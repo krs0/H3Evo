@@ -1,0 +1,63 @@
+{
+	"core:verdish" :
+	{
+		"texts" :
+		{
+			"specialty" :
+			{
+				"name" : "Poison Tent",
+				"tooltip" : "Machine Bonus: Poison Tent",
+				"description" : "{Poison Tent}\n\nIncreases the number of casts of the Poison Tent from 6 to 9."
+			}
+		},
+		"images" :
+		{
+			"large" : "HPL123Wh",
+			"small" : "HPS123Wh",
+			"specialtySmall" : "poisonTentSpecS",
+			"specialtyLarge" : "poisonTentSpecL"
+		},
+		"army" :
+		[
+			{
+				"creature" : "gnoll",
+				"min" : 18,
+				"max" : 24
+			},
+			{
+				"creature" : "poisonTent",
+				"min" : 1,
+				"max" : 1
+			},
+			{
+				"creature" : "serpentFly",
+				"min" : 4,
+				"max" : 5
+			}
+		],
+		"skills" :
+		[
+			{ "skill" : "wisdom", "level" : "basic" },
+			{ "skill" : "sorcery", "level" : "basic" }
+		],
+		"specialty" :
+		{
+			"secondary" : null,
+			"bonuses" :
+			{
+				"morePoison" :
+				{
+					"type" : "CASTS",
+					"val" : 3,
+					"limiters" :
+					[
+						{
+							"type" : "CREATURE_TYPE_LIMITER",
+							"creature" : "poisonTent"
+						}
+					]
+				}
+			}
+		}
+	}
+}
