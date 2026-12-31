@@ -13,21 +13,244 @@ Suggestions and help is more than welcome. There is a huge list of thigs to be d
 
 These starting ideas are mine or were gathered over the years from various sources. The main source of inspiration is player posts on: [heroescommunity.com forums](http://heroescommunity.com/forumdisplay.php3?FID=12)
 
-### Current status
-First version already up and running. It already makes use of some of the existing mods:
-Bellow a summary of notable changes. For full details please see the [wiki](https://github.com/krs0/H3Evo/wiki)
-- HotA added almost as is:
--   -  Warehouses made more random: (now they behave more like windmills)
--   -  Dimension Door balanced.
-- From Tides of War: Using only alternative upgrades and neutrals
-- Extra faction included: Heavenly Forge
-- From WoG: Using only a few submods: Neutral creatures, H3 Data patches, map decorations and WoG graphic fixes! mod
-- Various changes to SoD: new objects added or balance changes like:
--   -  Plague tent added to Necropolis instead of the first Aid tent. It casts plague
--   -  Hero Bubonic added with specialty Plague Tent
--   -  New artifact Cursed Lamp found on lava, gives Efreet
--   -  New artifact Mirage Lamp found on sand, gives Efreet of Geenies
-    -  New artifact type: Fused Artifacts (Combined artifacts that take up only 1 slot)
+## Player's manual
+
+H3Evo is built on Horn of the Abyss (HotA). This page lists everything that H3Evo changes on top of it, with exact values. Only the ratings that the computer player uses to judge creatures are left out. They are in the detailed READMEs. In the tables, *Before* is the value from HotA, or from the mod that the creature or building comes from.
+
+Each submod also has its own [detailed README](#submods-and-details) with ids and technical details for modders. More pictures and background are in the [wiki](https://github.com/krs0/H3Evo/wiki).
+
+### Requirements
+VCMI 1.8 and these mods: Horn of the Abyss, Tides of War, Heavenly Forge 2000, Wake of Gods (neutral creatures), Andruids' Expansion (Plague Tent) and Asphalt Terrain.
+
+The Initiative mod is optional.
+
+## General rules
+- Neutral creatures never join for free. When they join for gold, only 50% of the stack joins.
+- Spell research in the Mage Guild is enabled: 2 times per day for spell levels 1 to 4, once per day for level 5. Every research costs 1000 gold, plus this amount of mercury, sulfur, crystal and gems each:
+
+| Spell level | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| Each resource | 2 | 4 | 6 | 8 | 10 |
+
+- **Dimension Door:**
+  - Once per day, or twice per day with Expert Air Magic. On XL maps with underground, and bigger ones, always twice per day.
+  - Cannot be cast into the Fog of War
+  - Shows when the target has the wrong terrain type (water or land). Trying it anyway costs no mana, movement or daily cast.
+  - Landing next to a neutral creature starts a fight
+- **Lava** slows heroes down: movement cost is 125% instead of 100%
+
+## War machines
+| | Poison Tent (Fortress) | Plague Tent (Necropolis) |
+|---|---|---|
+| Replaces | First Aid Tent in the Blacksmith | First Aid Tent in the Blacksmith |
+| Price | 1500 gold | 1500 gold |
+| Effect | Maximum health of the target drops by 10%, and by more every round, up to 30% | Attack and defense of the target drop by 2. Repeated casts add up. |
+| Lasts | 3 rounds | 3 rounds |
+| Casts per battle | 6 (9 with Verdish) | 12 |
+
+Both work only on living creatures. The Plague Tent from Andruids' mod also had a 30% chance to cast poison. In H3Evo it casts only plague.
+
+![Poison Tent](Mods/poisonTent/Screenshots/Animations.png)
+
+## Heroes
+
+### Starting armies
+All heroes of a faction start with the same three stacks:
+
+| Faction | Now | Before |
+|---|---|---|
+| Castle | 14-20 Pikemen, 5-7 Archers, 4-5 Griffins | 10-20, 4-7, 4-5 |
+| Rampart | 16-22 Centaurs, 4-6 Dwarves, 3-4 Wood Elves | 12-24, 5-7, 2-4 |
+| Inferno | 20-30 Imps, 5-7 Gogs, 4-5 Hell Hounds | same as HotA |
+| Stronghold | 20-26 Goblins, 5-7 Wolf Riders, 4-6 Orcs | 20-30, 5-7, 5-6 |
+| Fortress | 18-24 Gnolls, 5-7 Lizardmen, 4-5 Serpent Flies | 15-25, 4-7, 3-4 |
+| Heavenly Forge | 16-22 Grunts, 4-6 Cyber Dead, 2-3 Pyros | 15, 7, 4 |
+
+Exceptions:
+- Three stacks of the same creature, in the amounts above: Valeska (Archers), Calh (Gogs), Ignatius (Imps), Gretchin (Goblins), Drakon (Gnolls), Wystan (Lizardmen), Singhell (Cyber Dead)
+- Ufretin: three stacks of 5-7 Dwarves
+- Piquedram: three stacks of 7-9 Stone Gargoyles (before: 5-7)
+- Straker: three stacks of 6-8 Walking Dead (same as HotA)
+- A second stack of their creature instead of the middle stack: Edric (Griffins), Ivor (Wood Elves), Fiona and Xeron (Hell Hounds), Korbac (Serpent Flies)
+- Jabarkas: 20-26 Goblins and two stacks of 5-6 Orcs
+- Bron: 3-4 Basilisks instead of Lizardmen (before: 4-7)
+- Rengust: 2 Stingers instead of Pyros
+- A war machine instead of the middle stack: Christian, Pyre, Gerwulf and Gurnisson (Ballista), Rion and Gem (First Aid Tent), Verdish (Poison Tent)
+- Bubonic: two stacks of 3-5 Zombies and a Plague Tent (before: 20-30 Skeletons, 4-6 Wights and a Plague Tent)
+- Conflux, only these four heroes. This change [does not work yet](Mods/sodModifications/README.md#known-problems):
+  - Fiur and Ignissa: 15-25 Pixies, 3-5 Air Elementals, 2-3 Fire Elementals
+  - Lacus and Kalt: 15-25 Pixies, 3-5 Water Elementals, 3-4 Water Elementals
+
+### Skills and specialties
+| Hero | Now | Before |
+|---|---|---|
+| Verdish | Specialty Poison Tent (9 casts instead of 6), Basic Sorcery | Specialty First Aid, Basic First Aid |
+| Ash | Basic Fire Magic | Basic Eagle Eye |
+| Synca | Advanced Leadership | Basic Leadership, Basic Scholar |
+| Heretics (all) | Start with 2 Knowledge | 1 Knowledge |
+| Flamius | Basic Offense | Basic Estates |
+| Singhell | Advanced Tactics | Basic Tactics, Basic Intelligence |
+| Agar | Advanced Wisdom | Basic Wisdom, Basic Earth Magic |
+| Everest | Starts with Shield and Bloodlust | Starts with Assume Control |
+| Deckard (Armorer), Charity (Sorcery) | Specialty gives 5% per level | 7% per level |
+| Sheikleen (Intelligence) | Specialty gives 5% per level | 10% per level |
+
+Skills that are not listed stay as they were.
+
+## Towns
+Only the changed parts of the price are listed. The rest of the price stays.
+
+| Town | Building | Now | Before |
+|---|---|---|---|
+| Castle | Griffin Tower | Needs Guardhouse | Needs Barracks |
+| Castle | Upg. Cathedral (Paladins) | 10000 gold, 10 gems | 5000 gold, 5 gems |
+| Rampart | Enchanted Spring | 5 crystal | 10 crystal |
+| Rampart | Unicorn Glade | 5 gems | 10 gems |
+| Rampart | Dragon Cliffs | Needs only Unicorn Glade | Needs Dendroid Arches and Mage Guild level 2 |
+| Tower | Mage Tower | 1 each of mercury, sulfur, crystal and gems | 5 each |
+| Tower | Dragon Factory (Drake Golems) | Also needs Mage Tower | |
+| Inferno | Castle Gate | 5000 gold | 10000 gold |
+| Necropolis | Necromancy Amplifier | 1500 gold | 1000 gold |
+| Necropolis | Skeleton Transformer | 1500 gold | 1000 gold |
+| Dungeon | Mana Vortex | 2500 gold | 1000 gold |
+| Dungeon | Labyrinth | 3000 gold, 5 ore, 5 gems | 4000 gold, 10 ore, 10 gems |
+| Dungeon | Primeval Maw (Illithids) | 3000 gold | 1000 gold |
+| Dungeon | Manticore Lair | 4000 gold | 5000 gold |
+| Dungeon | Dragon Cave | Needs Manticore Lair and either Labyrinth or Primeval Maw. No Mage Guild needed. | Needs Mage Guild level 2 and Chapel of Stilled Voices |
+| Stronghold | Ogre Fort | 10 wood | 20 wood |
+| Stronghold | Cyclops Cave | 10 ore | 20 ore |
+| Fortress | Upg. Gorgon Lair | 3000 gold. Needs Marketplace and Basilisk Pit. | 2000 gold. Needs Resource Silo. |
+| Conflux | Upg. Magic Lantern | Needs only Garden of Life | Also needs Mage Guild level 1 |
+| Conflux | Pyre | 10000 gold, 10 mercury | 15000 gold, 20 mercury |
+| Heavenly Forge | Nanomedic | Heals 3 health per creature level | 7 per creature level |
+
+## Creatures
+
+### Original creatures
+| Creature | | Now | Before |
+|---|---|---|---|
+| Hell Hound | Weekly growth | 6 | 5 |
+| Sharpshooter | Group size on the map | 15-25 | 10-16 |
+
+### Tides of War
+Only creatures are used. Every original faction has one alternative creature with its upgrade:
+
+| Castle | Rampart | Tower | Inferno | Necropolis | Dungeon | Stronghold | Fortress | Conflux |
+|---|---|---|---|---|---|---|---|---|
+| Templar, Paladin | Dryad, Oak Dryad | Drake Golem, Dragon Golem | Succubus, Lilim | Werewolf, Dire Werewolf | Illithid, Alhoon | Couatl, Quetzalcouatl | Troll Witch, Troll Hag | Triton, Abyssal Triton |
+
+New neutral creatures: Dread Skipper, Mermaid, Ghost. The Demilich is disabled.
+
+Pictures are in the wiki: [alternative creatures](https://github.com/krs0/H3Evo/wiki/ToW-Alternative-Creatures), [neutral creatures](https://github.com/krs0/H3Evo/wiki/ToW-Neutral-Creatures).
+
+| Creature | | Now | Before |
+|---|---|---|---|
+| Templar, Paladin | Weekly growth | 1 | 2 |
+| Templar, Paladin | Morale | +1 for the whole army, like Angels | none |
+| Templar | Destroy Undead | Cast automatically when the battle starts, spell power 50 | Cast once on a chosen target, spell power 30 |
+| Paladin | Destroy Undead | Cast automatically when the battle starts, spell power 50 | Holy Punishment on a chosen target, spell power 50 |
+| Paladin | Prayer | Cast 2 times on a chosen ally, for 5 rounds | Cast automatically when the battle starts |
+| Drake Golem | Price | 2500 gold | 2000 gold |
+| Drake Golem | Magic | Spell damage reduced by 25% | 20% magic resistance |
+| Dragon Golem | Price | 5000 gold | 4000 gold |
+| Dragon Golem | Speed | 12 | 15 |
+| Dragon Golem | Magic | Spell damage reduced by 50% | 40% magic resistance |
+| Illithid | Hypnotize | 1 cast, spell power 25 | 3 casts, spell power 80 |
+| Alhoon | Hypnotize | 2 casts, spell power 50 | 5 casts, spell power 160 |
+| Quetzalcouatl | Speed | 12 | 14 |
+| Triton | Price | 250 gold | 230 gold |
+| Triton | Damage | 3-6 | 2-5 |
+| Abyssal Triton | Price | 350 gold | 275 gold |
+| Abyssal Triton | Damage | 3-7 | 4-5 |
+| Abyssal Triton | Trawl (target cannot move) | 1 round | 3 rounds |
+
+### Heavenly Forge
+| Creature | | Now | Before |
+|---|---|---|---|
+| Grunt | Price | 70 gold | 80 gold |
+| Trooper | Price | 100 gold | 120 gold |
+| Grunt, Trooper | Weekly growth | 12 | 10 |
+| Cyber Dead, Cyber Zombie | Attack bonus from Cyber Bloodlust | 3 | 10 |
+| Pyro, Pyromaniac | Weekly growth | 5 | 6 |
+| Stinger | Health | 40 | 50 |
+| Stinger | Price | 500 gold | 550 gold |
+| Bruiser | Health | 50 | 70 |
+| Bruiser | Price | 650 gold | 700 gold |
+| Bruiser | Shooting | No longer shoots and no longer casts Meteor Shower | Shoots, 20% chance of Meteor Shower |
+| Jump Soldier | Health | 70 | 60 |
+| Juggernaut | Damage | 45-60 | 45-70 |
+| Juggernaut | Retaliation | Once per round | Unlimited |
+| Dreadnought | Attack, defense | 35, 35 | 40, 40 |
+| Dreadnought | Speed | 10 | 13 |
+| Dreadnought | Damage | 45-60 | 45-70 |
+| Dreadnought | Instant kill | Removed | 50% chance to kill one more creature |
+
+The Slugger no longer appears in the game, and the spell Assume Control cannot be learned.
+
+### Wake of Gods
+Only [neutral creatures](https://github.com/krs0/H3Evo/wiki/WoG-Neutral-Creatures) are used: Santa Gremlin, Sylvan Centaur, Arctic Sharpshooter, Lava Sharpshooter, Nightmare, Hell Steed, Sorceress, War Zealot, Gorynych, Dracolich.
+
+The Werewolf with its dwelling and the Ghost are disabled, because Tides of War has them too.
+
+## Artifacts
+
+### Fused artifacts
+These combined artifacts take up only one slot. They cannot be taken apart anymore, and they keep the bonuses of all their parts:
+
+| Artifact | Total effect |
+|---|---|
+| Bow of the Sharpshooter | +30% Archery, no range or wall penalty, can shoot when enemies are adjacent |
+| Cloak of the Undead King | +30% Necromancy, raises better undead. HotA does not allow assembling it. |
+| Cornucopia | +4 mercury, sulfur, crystal and gems per day |
+| Elixir of Life | +4 health and +25% health, heals 50 health per round |
+| Ring of the Magi | Spells last 56 rounds longer |
+| Statue of Legion | +50% creature growth, and +5, +4, +3, +2, +1 growth for levels 2 to 6 |
+| Wizard's Well | Restores all spell points every day |
+| Golden Goose (HotA) | +7000 gold per day |
+| Ironfist of the Ogre (HotA) | +5 attack, +5 defense, +4 power, +4 knowledge. Casts Haste, Bloodlust, Fire Shield and Counterstrike when the battle starts. |
+| Pendant of Reflection (HotA) | +50% magic resistance |
+| Diplomat's Cloak (HotA) | Surrendering costs 30% less. The [other effects](Mods/FusedArtifacts/README.md#known-problems) from HotA are missing. |
+
+### Rarity
+- Boots of Speed: Major instead of Minor
+- Pendant of Second Sight: Minor instead of Major
+- Recanter's Cloak and Orb of Inhibition do not appear in the game, as in HotA
+
+## Map objects
+
+![Demon Domain and lamp](Mods/MapObjects/Screenshots/Map%20Objects.png)
+
+- **Cursed Lamp** (new, on lava): sells 1, 2 or 3 Efreet Sultans, once, for 1100 gold each
+- **Mirage Lamp** (new, on sand): sells either 4-7 Master Genies for 600 gold each, or 1-3 Efreet Sultans for 1100 gold each, once
+- **Ancient Lamp** (HotA): appears only on snow
+- **Demon Domain** (new creature bank, on lava, sand and asphalt): defeat an Inferno army to get Efreeti
+
+| Chance | Guards | Reward |
+|---|---|---|
+| 30% | 10 Pit Fiends, 14 Demons (some may be Horned Demons), 10 Hell Hounds | 4 Efreeti |
+| 30% | 14 Pit Fiends, 20 Horned Demons, 14 Hell Hounds | 6 Efreeti |
+| 30% | 20 Pit Lords, 30 Horned Demons, 20 Cerberi | 8 Efreeti |
+| 10% | 28 Pit Lords, 40 Horned Demons, 28 Cerberi | 10 Efreeti |
+
+- **Experimental Shop** (HotA): rewards 1 to 4 Drake Golems instead of Giants
+- **Warehouses** (HotA) give a random amount every week:
+  - Wood and Ore: 7-14 instead of 10
+  - Mercury, Sulfur, Crystal and Gems: 5-9 instead of 6
+
+## Submods and details
+| Submod | What is in it |
+|---|---|
+| [Poison Tent](Mods/poisonTent/README.md) | Fortress war machine, Verdish |
+| [Plague Tent](Mods/plagueTent/README.md) | Necropolis war machine, Bubonic |
+| [Map Objects](Mods/MapObjects/README.md) | Cursed Lamp, Mirage Lamp, Demon Domain |
+| [Fused Artifacts](Mods/FusedArtifacts/README.md) | One-slot combined artifacts |
+| [Modifications to SoD](Mods/sodModifications/README.md) | Original heroes, towns, creatures and artifacts |
+| [Modifications to HotA](Mods/hotaModifications/README.md) | Warehouses, Experimental Shop |
+| [Modifications to ToW](Mods/ToWModifications/README.md) | Tides of War creatures |
+| [Modifications to Forge2K](Mods/Forge2KModifications/README.md) | Heavenly Forge |
+| [Modifications to WoG](Mods/wogModifications/README.md) | Disabled Wake of Gods creatures |
+
+## Plans
 
 > Continuously consolidating all the seemingly separate ideas, into a cohesive expansion  
 > Implementing some of the no-brainers. (Things that are obvious to add and some of the low-hanging fruits)  
