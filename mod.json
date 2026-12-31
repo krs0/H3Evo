@@ -47,7 +47,8 @@
 		"tides-of-war.neutral-creatures",
 		"tides-of-war.hota-balance-compatibility-patch",
 		"andruids-expansion",
-		"andruids-expansion.plaguetent"
+		"andruids-expansion.plaguetent",
+		"initiative"
 	],
 	"conflicts" :
 	[
