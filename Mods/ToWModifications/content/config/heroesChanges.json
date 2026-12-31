@@ -262,7 +262,7 @@
 	"tides-of-war.heroes:mdtOdetta" : {
 		"army" : [
 			{
-				"creature" : "apprenticeGremlin",
+				"creature" : "gremlin",
 				"min" : 30,
 				"max" : 40
 			},
@@ -282,7 +282,7 @@
 	"tides-of-war.heroes:mdtVerstan" : {
 		"army" : [
 			{
-				"creature" : "apprenticeGremlin",
+				"creature" : "gremlin",
 				"min" : 30,
 				"max" : 40
 			},
