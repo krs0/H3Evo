@@ -22,9 +22,6 @@ Each artifact sets `"fusedComponents" : true`. The game then ignores the bonuses
 | `hota.artifacts:goldenGoose` | 7000 gold per day instead of 4750 |
 | `hota.artifacts:ironfistOfTheOgre` | Attack +5, defense +5, power +4, knowledge +4 |
 | `hota.artifacts:pendantOfReflection` | Magic resistance 50% instead of 20% |
-| `hota.artifacts:diplomatsCloak` | Surrender discount 30% |
+| `hota.artifacts:diplomatsCloak` | Surrender discount 30%. Its own bonuses stay: `BATTLE_CAN_FLEE` 50, `BATTLE_CAN_SURRENDER` 50, `DIPLOMACY_ARMY_STRENGTH_MULTIPLIER` 300. |
 
 HotA forbids assembling `core:cloakOfTheUndeadKing` (submod `bannedCotUK`), so players normally cannot get it.
-
-## Known problems
-- `hota.artifacts:diplomatsCloak` loses the bonuses that it has in HotA, because `bonuses#override` does not list them: `BATTLE_CAN_FLEE`, `BATTLE_CAN_SURRENDER` and `DIPLOMACY_ARMY_STRENGTH_MULTIPLIER` 300 (army counts as three times stronger for diplomacy).

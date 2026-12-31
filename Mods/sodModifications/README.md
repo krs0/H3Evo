@@ -139,6 +139,3 @@ File: `content/config/artifactsChanges.json`
 
 ## Terrain
 File: `content/config/terrainsChanges.json`. `core:lava` has `moveCost` 125 instead of 100.
-
-## Known problems
-- `confluxHeroesChanges.json` uses creatures that do not exist: `pixies` and `airElementals`. The correct ids are `pixie` and `airElemental`. This affects Fiur, Ignissa, Lacus and Kalt.

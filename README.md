@@ -77,7 +77,7 @@ Exceptions:
 - Rengust: 2 Stingers instead of Pyros
 - A war machine instead of the middle stack: Christian, Pyre, Gerwulf and Gurnisson (Ballista), Rion and Gem (First Aid Tent), Verdish (Poison Tent)
 - Bubonic: two stacks of 3-5 Zombies and a Plague Tent (before: 20-30 Skeletons, 4-6 Wights and a Plague Tent)
-- Conflux, only these four heroes. This change [does not work yet](Mods/sodModifications/README.md#known-problems):
+- Conflux, only these four heroes:
   - Fiur and Ignissa: 15-25 Pixies, 3-5 Air Elementals, 2-3 Fire Elementals
   - Lacus and Kalt: 15-25 Pixies, 3-5 Water Elementals, 3-4 Water Elementals
 
@@ -209,7 +209,7 @@ These combined artifacts take up only one slot. They cannot be taken apart anymo
 | Golden Goose (HotA) | +7000 gold per day |
 | Ironfist of the Ogre (HotA) | +5 attack, +5 defense, +4 power, +4 knowledge. Casts Haste, Bloodlust, Fire Shield and Counterstrike when the battle starts. |
 | Pendant of Reflection (HotA) | +50% magic resistance |
-| Diplomat's Cloak (HotA) | Surrendering costs 30% less. The [other effects](Mods/FusedArtifacts/README.md#known-problems) from HotA are missing. |
+| Diplomat's Cloak (HotA) | Surrendering costs 30% less. The hero can surrender to an enemy without a hero, and can retreat or surrender when defending a town or after casting a spell in the first round. Neutral creatures see the hero's army as 3 times stronger. |
 
 ### Rarity
 - Boots of Speed: Major instead of Minor

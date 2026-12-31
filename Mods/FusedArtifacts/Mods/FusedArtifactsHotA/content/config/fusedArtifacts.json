@@ -2,6 +2,18 @@
 	"hota.artifacts:diplomatsCloak" : {
 		"fusedComponents" : true,
 		"bonuses#override" : {
+			"canFlee" : {
+				"type" : "BATTLE_CAN_FLEE",
+				"val" : 50
+			},
+			"canSurrender" : {
+				"type" : "BATTLE_CAN_SURRENDER",
+				"val" : 50
+			},
+			"diplomacy" : {
+				"type" : "DIPLOMACY_ARMY_STRENGTH_MULTIPLIER",
+				"val" : 300
+			},
 			"surrenderDiscount" : {
 				"type" : "SURRENDER_DISCOUNT",
 				"val" : 30,
