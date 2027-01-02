@@ -1,7 +1,10 @@
 {
 	"core:creatureGeneratorCommon" : {
 		"types" : {
-			"howlingHollow" : null
+			"howlingHollow" : { // no templates: cannot be placed on maps
+				"creatures" : null,
+				"templates" : null
+			}
 		}
 	}
 }
