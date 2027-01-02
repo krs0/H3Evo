@@ -1,6 +1,5 @@
 {
-	"hero.forge2k.cyb_deckard2k.specialty.description": "Confère un bonus de 5 % par niveau au pourcentage de la compétence Défense.",
-	"hero.forge2k.tp_charity2k.specialty.description": "Bénéficie d’un bonus de 5 % par niveau au pourcentage de la compétence Sorcellerie.",
-	"hero.forge2k.tp_everest2k.specialty.description": "Bénéficie d’un bonus de 10 % par niveau à la compétence Mysticisme.",
-	"hero.forge2k.tp_sheikleen2k.specialty.description": "Bénéficie d’un bonus de 5 % par niveau au pourcentage de la compétence Intelligence."
+	"hero.forge2k.cyb_deckard2k.specialty.description" : "Confère un bonus de 5 % par niveau au pourcentage de la compétence Défense.",
+	"hero.forge2k.tp_charity2k.specialty.description" : "Bénéficie d’un bonus de 5 % par niveau au pourcentage de la compétence Sorcellerie.",
+	"hero.forge2k.tp_sheikleen2k.specialty.description" : "Bénéficie d’un bonus de 5 % par niveau au pourcentage de la compétence Intelligence."
 }

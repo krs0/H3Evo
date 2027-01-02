@@ -1,7 +1,0 @@
-{
-	"tides-of-war.neutral-creatures:mdtDemilich" : {
-		"faction" : "neutral",
-		"special" : true,
-		"disabled" : true
-	}
-}

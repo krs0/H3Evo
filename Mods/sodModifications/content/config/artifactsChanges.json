@@ -1,18 +1,9 @@
 {
 	"core:bootsOfSpeed" : {
-		"class": "MAJOR"
+		"class" : "MAJOR"
 	},
 
 	"core:pendantOfSecondSight" : {
-		"class": "MINOR"
-	},
-
-	// These 2 should be disabled since HotA 1.5, but are not
-	"core:recantersCloak" : {
-		"class": "SPECIAL"
-	},
-
-	"core:orbOfInhibition": {
-		"class": "SPECIAL"
+		"class" : "MINOR"
 	}
 }

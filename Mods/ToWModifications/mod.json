@@ -1,41 +1,30 @@
 {
+	"name" : "Modifications to ToW",
+	"description" : "Various changes to ToW, only alternative and neutral creatures are used.",
+	"modType" : "Mechanics",
+	"author" : "krs",
+	"version" : "0.1",
+	"downloadSize" : 0.08,
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"depends" : [
+		"tides-of-war",
+		"tides-of-war.alternative-creatures",
+		"tides-of-war.neutral-creatures"
+	],
 	"softDepends" : [
 		"hota.gamebalance.factions",
 		"tides-of-war.hota-building-patch",
 		"tides-of-war.hota-balance-compatibility-patch"
 	],
-	"name" : "Modifications to ToW",
-	"description" : "Various changes to ToW, ony alternate and neutral creatures used.",
-	"modType" : "Mechanics",
-	"author" : "krs",
-	"contact" : "",
-	"version" : "0.1",
-	"downloadSize" : 0.08,
-	"compatibility" :
-	{
-		"min" : "1.5.5"
-	},
-	"depends" :
-	[
-		"tides-of-war",
-		"tides-of-war.alternative-creatures",
-		"tides-of-war.neutral-creatures"
-	],
-	"factions" :
-	[
+	"factions" : [
 		"config/factionsChanges.json"
 	],
-	"creatures" :
-	[
-		"config/creaturesChanges.json",
-		"config/creaturesDisables.json"
+	"creatures" : [
+		"config/creaturesChanges.json"
+	],
+	"spells" : [
+		"config/spellsChanges.json"
 	]
-	//"heroes"
-	//[
-	//	"tides-of-war.heroes",
-	//],
-	//"spells" :
-	//[
-	//	"config/spellsChanges.json"
-	//]
 }

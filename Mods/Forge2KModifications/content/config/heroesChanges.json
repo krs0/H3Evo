@@ -1,7 +1,11 @@
 {
 	// cyborgs
-	"forge2k:cyb_deckard2k" :
-	{
+	"forge2k:cyb_deckard2k" : {
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the effect of Armorer by 5% per hero level."
+			}
+		},
 		"army" : [
 			{
 				"creature" : "gruntSoldier2k",
@@ -19,27 +23,12 @@
 				"max" : 3
 			}
 		],
-		"texts" : {
-			"specialty" : {
-				"description" : "Receives a 5% per level bonus to Armorer skill percentage."
-			}
-		},
 		"specialty" : {
-			"bonuses" : {
-				"armorer" : {
-					"type" : "GENERAL_DAMAGE_REDUCTION",
-					"subtype" : "damageTypeAll",
-					"targetSourceType" : "SECONDARY_SKILL",
-					"val" : 5,
-					"valueType" : "PERCENT_TO_BASE",
-					"updater" : "TIMES_HERO_LEVEL"
-				}
-			}
+			"stepSize" : 5
 		}
 	},
 
-	"forge2k:cyb_flamius2k" :
-	{
+	"forge2k:cyb_flamius2k" : {
 		"army" : [
 			{
 				"creature" : "gruntSoldier2k",
@@ -59,18 +48,17 @@
 		],
 		"skills" : [
 			{
-				"level" : "basic",
-				"skill" : "logistics"
+				"skill" : "logistics",
+				"level" : "basic"
 			},
 			{
-				"level" : "basic",
-				"skill" : "offence"
+				"skill" : "offence",
+				"level" : "basic"
 			}
 		]
 	},
 
-	"forge2k:cyb_jules2k" :
-	{
+	"forge2k:cyb_jules2k" : {
 		"army" : [
 			{
 				"creature" : "gruntSoldier2k",
@@ -90,8 +78,7 @@
 		]
 	},
 
-	"forge2k:cyb_null2k" :
-	{
+	"forge2k:cyb_null2k" : {
 		"army" : [
 			{
 				"creature" : "gruntSoldier2k",
@@ -111,8 +98,7 @@
 		]
 	},
 
-	"forge2k:cyb_rengust2k" :
-	{
+	"forge2k:cyb_rengust2k" : {
 		"army" : [
 			{
 				"creature" : "gruntSoldier2k",
@@ -126,14 +112,13 @@
 			},
 			{
 				"creature" : "stringer2k",
-				"max" : 2,
-				"min" : 2
+				"min" : 2,
+				"max" : 2
 			}
 		]
 	},
 
-	"forge2k:cyb_singhell2k" :
-	{
+	"forge2k:cyb_singhell2k" : {
 		"army" : [
 			{
 				"creature" : "cyberDead2k",
@@ -151,17 +136,15 @@
 				"max" : 6
 			}
 		],
-		
-		"skills": [
-			{ 
+		"skills" : [
+			{
 				"skill" : "tactics",
 				"level" : "advanced"
 			}
 		]
 	},
 
-	"forge2k:cyb_sprinter2k" :
-	{
+	"forge2k:cyb_sprinter2k" : {
 		"army" : [
 			{
 				"creature" : "gruntSoldier2k",
@@ -181,8 +164,7 @@
 		]
 	},
 
-	"forge2k:cyb_sturm2k" :
-	{
+	"forge2k:cyb_sturm2k" : {
 		"army" : [
 			{
 				"creature" : "gruntSoldier2k",
@@ -202,8 +184,7 @@
 		]
 	},
 
-	"forge2k:cyb_sunnith2k" :
-	{
+	"forge2k:cyb_sunnith2k" : {
 		"army" : [
 			{
 				"creature" : "gruntSoldier2k",
@@ -224,8 +205,7 @@
 	},
 
 	// techno junkies
-	"forge2k:tp_agar2k" :
-	{
+	"forge2k:tp_agar2k" : {
 		"army" : [
 			{
 				"creature" : "gruntSoldier2k",
@@ -251,8 +231,12 @@
 		]
 	},
 
-	"forge2k:tp_charity2k" :
-	{
+	"forge2k:tp_charity2k" : {
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the effect of Sorcery by 5% per hero level."
+			}
+		},
 		"army" : [
 			{
 				"creature" : "gruntSoldier2k",
@@ -271,31 +255,11 @@
 			}
 		],
 		"specialty" : {
-			"bonuses" : {
-				"sorcery" : {
-					"type" : "SPELL_DAMAGE",
-					"targetSourceType" : "SECONDARY_SKILL",
-					"val" : 5,
-					"valueType" : "PERCENT_TO_BASE",
-					"updater" : "TIMES_HERO_LEVEL"
-				}
-			}
-		},
-		"texts" :
-		{
-			"name" : "Charity",
-			"biography" : "After the Succession Wars, Charity left the continent of Enroth, lusting after more excitement and conflict. Eventually, she was attracted to the roaring call of the Heavenly Forge, like a moth drawn to the flame.",
-			"specialty" :
-			{
-				"name" : "Sorcery",
-				"description" : "{Sorcery}\r\n\r\nReceives a 5% per level bonus to Sorcery skill percentage.",
-				"tooltip" : "Secondary Skill Bonus: Sorcery"
-			}
+			"stepSize" : 5
 		}
 	},
 
-	"forge2k:tp_cistrict2k" :
-	{
+	"forge2k:tp_cistrict2k" : {
 		"army" : [
 			{
 				"creature" : "gruntSoldier2k",
@@ -315,8 +279,7 @@
 		]
 	},
 
-	"forge2k:tp_elthas2k" :
-	{
+	"forge2k:tp_elthas2k" : {
 		"army" : [
 			{
 				"creature" : "gruntSoldier2k",
@@ -336,8 +299,7 @@
 		]
 	},
 
-	"forge2k:tp_everest2k" :
-	{
+	"forge2k:tp_everest2k" : {
 		"army" : [
 			{
 				"creature" : "gruntSoldier2k",
@@ -355,26 +317,10 @@
 				"max" : 3
 			}
 		],
-		"spellbook" :
-		[
-			"shield",
-			"bloodlust"
-		],
-		"texts" :
-		{
-			"name" : "Everest",
-			"biography" : "Everest was banished from Bracada for taking over wizads' golems and other animated servants. In the more turbulent circles of Techno Junkies, his impulses stopped sparking controversy, allowing him to perfect the art of controlling magical constructs.",
-			"specialty" :
-			{
-				"name" : "Mysticism",
-				"description" : "{Mysticism}\r\n\r\nReceives a 10% per level bonus to Mysticism skill.",
-				"tooltip" : "Secondary Skill Bonus: Mysticism"
-			}
-		}
+		"spellbook" : [ "shield", "bloodlust" ]
 	},
 
-	"forge2k:tp_kastore2k" :
-	{
+	"forge2k:tp_kastore2k" : {
 		"army" : [
 			{
 				"creature" : "gruntSoldier2k",
@@ -394,8 +340,7 @@
 		]
 	},
 
-	"forge2k:tp_leanne2k" :
-	{
+	"forge2k:tp_leanne2k" : {
 		"army" : [
 			{
 				"creature" : "gruntSoldier2k",
@@ -415,45 +360,31 @@
 		]
 	},
 
-	"forge2k:tp_sheikleen2k" :
-	{
-		"army" : [
-			{
-				"creature" : "gruntSoldier2k",
-				"min" : 16,
-				"max" : 22
-			},
-			{
-				"creature" : "cyberDead2k",
-				"min" : 4,
-				"max" : 6
-			},
-			{
-				"creature" : "pyro2k",
-				"min" : 2,
-				"max" : 3
-			}
-		],
-		"specialty" :
-		{
-			"bonuses" : {
-				"intelligence" : {
-					"type" : "MANA_PER_KNOWLEDGE_PERCENTAGE",
-					"targetSourceType" : "SECONDARY_SKILL",
-					"val" : 5,
-					"valueType" : "PERCENT_TO_TARGET_TYPE",
-					"updater" : "TIMES_HERO_LEVEL"
-				}
-			}
-		},
+	"forge2k:tp_sheikleen2k" : {
 		"texts" : {
-			"name" : "Sheikleen",
-			"biography" : "Enigmas like Sheikleen are not uncommon in the ranks of the Heavenly Forge. She emerged one day among the chain of command and her directives won battles, so she was universally deemed a useful asset. Still, there's always an ulterior motive with these kind of people.",
 			"specialty" : {
-				"name" : "Intelligence",
-				"description" : "{Intelligence}\r\n\r\nReceives a 5% per level bonus to Intelligence skill percentage.",
-				"tooltip" : "Secondary Skill Bonus: Intelligence"
+				"description" : "Increases the effect of Intelligence by 5% per hero level."
 			}
+		},
+		"army" : [
+			{
+				"creature" : "gruntSoldier2k",
+				"min" : 16,
+				"max" : 22
+			},
+			{
+				"creature" : "cyberDead2k",
+				"min" : 4,
+				"max" : 6
+			},
+			{
+				"creature" : "pyro2k",
+				"min" : 2,
+				"max" : 3
+			}
+		],
+		"specialty" : {
+			"stepSize" : 5
 		}
 	}
 }

@@ -7,7 +7,7 @@ Balance changes to the Heavenly Forge faction.
 - Mod id: `h3evo.forge2kmodifications`
 - Depends on: `forge2k`
 
-*Before* is the last value set by the game or by a mod that loads earlier. `requires#override` replaces the whole list of requirements.
+*Before* is the last value set by the game or by a mod that loads earlier.
 
 ## Creatures
 File: `content/config/creaturesChanges.json`
@@ -35,19 +35,16 @@ File: `content/config/creaturesChanges.json`
 | `forge2k:nagaHeavy2k` | `aiValue` | `3000` | `3550` | Forge2K |
 | `forge2k:jumpTrooper2k` | `hitPoints` | `70` | `60` | Forge2K |
 | `forge2k:jumpTrooper2k` | `aiValue` | `1600` | `1570` | Forge2K |
-| `forge2k:juggernaut2k` | `damage.min` | `45` | `45` | Forge2K |
 | `forge2k:juggernaut2k` | `damage.max` | `60` | `70` | Forge2K |
 | `forge2k:juggernaut2k` | `aiValue` | `7200` | `8500` | Forge2K |
-| `forge2k:dreadnought2k` | `hitPoints` | `400` | `400` | Forge2K |
 | `forge2k:dreadnought2k` | `speed` | `10` | `13` | Forge2K |
 | `forge2k:dreadnought2k` | `attack` | `35` | `40` | Forge2K |
 | `forge2k:dreadnought2k` | `defense` | `35` | `40` | Forge2K |
-| `forge2k:dreadnought2k` | `damage.min` | `45` | `45` | Forge2K |
 | `forge2k:dreadnought2k` | `damage.max` | `60` | `70` | Forge2K |
 | `forge2k:dreadnought2k` | `fightValue` | `7635` | `16000` | Forge2K |
 | `forge2k:dreadnought2k` | `aiValue` | `12000` | `20000` | Forge2K |
 
-`abilities#override` replaces all abilities of these creatures. Compared with Forge2K, it removes:
+These abilities are set to `null`, which removes them:
 
 | Creature | Removed |
 |---|---|
@@ -87,4 +84,4 @@ File: `content/config/spellsChanges.json`
 | Spell | H3Evo | Before |
 |---|---|---|
 | `forge2k:cyberBloodlust` | +3 attack | +10 attack |
-| `forge2k:assumeControl2k` | Level 0, no chance to appear in towns, no effect | Level 4 combat spell |
+| `forge2k:assumeControl2k` | Marked as `special`, so it does not appear in the game | Level 4 combat spell |

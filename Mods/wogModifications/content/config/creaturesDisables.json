@@ -1,12 +1,9 @@
 {
 	"wake-of-gods.creatures:werewolf" : {
-		"faction" : "neutral",
-		"special" : true,
-		"disabled" : true
+		"special" : true
 	},
+
 	"wake-of-gods.creatures:ghost" : {
-		"faction" : "neutral",
-		"special" : true,
-		"disabled" : true
+		"special" : true
 	}
 }

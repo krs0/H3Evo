@@ -3,61 +3,42 @@
 	"description" : "Various changes to Forge2k, mainly balance",
 	"modType" : "Mechanics",
 	"author" : "krs",
-	"contact" : "",
 	"version" : "0.1",
 	"downloadSize" : 0.08,
-	"compatibility" :
-	{
-		"min" : "1.5.5"
+	"compatibility" : {
+		"min" : "1.8.0"
 	},
-	"depends" :
-	[
+	"depends" : [
 		"forge2k"
 	],
-	"factions" :
-	[
+	"factions" : [
 		"config/factionsChanges.json"
 	],
-	"heroes" :
-	[
+	"heroes" : [
 		"config/heroesChanges.json"
 	],
-	"creatures" :
-	[
+	"creatures" : [
 		"config/creaturesChanges.json"
 	],
-	"spells" :
-	[
+	"spells" : [
 		"config/spellsChanges.json"
 	],
-	"german": {
-		"translations": [
-			"translation/h3evo-specialties/german.json"
-		]
+	"german" : {
+		"translations" : [ "translation/h3evo-specialties/german.json" ]
 	},
-	"chinese": {
-		"translations": [
-			"translation/h3evo-specialties/chinese.json"
-		]
+	"chinese" : {
+		"translations" : [ "translation/h3evo-specialties/chinese.json" ]
 	},
-	"russian": {
-		"translations": [
-			"translation/h3evo-specialties/russian.json"
-		]
+	"russian" : {
+		"translations" : [ "translation/h3evo-specialties/russian.json" ]
 	},
-	"polish": {
-		"translations": [
-			"translation/h3evo-specialties/polish.json"
-		]
+	"polish" : {
+		"translations" : [ "translation/h3evo-specialties/polish.json" ]
 	},
-	"ukrainian": {
-		"translations": [
-			"translation/h3evo-specialties/ukrainian.json"
-		]
+	"ukrainian" : {
+		"translations" : [ "translation/h3evo-specialties/ukrainian.json" ]
 	},
-	"french": {
-		"translations": [
-			"translation/h3evo-specialties/french.json"
-		]
+	"french" : {
+		"translations" : [ "translation/h3evo-specialties/french.json" ]
 	}
 }

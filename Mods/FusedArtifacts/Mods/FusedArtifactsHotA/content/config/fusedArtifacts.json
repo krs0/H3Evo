@@ -1,19 +1,7 @@
 {
 	"hota.artifacts:diplomatsCloak" : {
 		"fusedComponents" : true,
-		"bonuses#override" : {
-			"canFlee" : {
-				"type" : "BATTLE_CAN_FLEE",
-				"val" : 50
-			},
-			"canSurrender" : {
-				"type" : "BATTLE_CAN_SURRENDER",
-				"val" : 50
-			},
-			"diplomacy" : {
-				"type" : "DIPLOMACY_ARMY_STRENGTH_MULTIPLIER",
-				"val" : 300
-			},
+		"bonuses" : {
 			"surrenderDiscount" : {
 				"type" : "SURRENDER_DISCOUNT",
 				"val" : 30,
@@ -21,20 +9,19 @@
 			}
 		}
 	},
+
 	"hota.artifacts:goldenGoose" : {
 		"fusedComponents" : true,
-		"bonuses#override" : {
+		"bonuses" : {
 			"gold" : {
-				"type" : "GENERATE_RESOURCE",
-				"subtype" : "resource.gold",
-				"valueType" : "BASE_NUMBER",
 				"val" : 7000
 			}
 		}
 	},
+
 	"hota.artifacts:ironfistOfTheOgre" : {
 		"fusedComponents" : true,
-		"bonuses#override" : {
+		"bonuses" : {
 			"attack" : {
 				"type" : "PRIMARY_SKILL",
 				"subtype" : "primarySkill.attack",
@@ -58,40 +45,15 @@
 				"subtype" : "primarySkill.knowledge",
 				"val" : 4,
 				"valueType" : "BASE_NUMBER"
-			},
-			"spell1" : {
-				"type" : "OPENING_BATTLE_SPELL",
-				"subtype" : "spell.haste",
-				"val" : 50,
-				"valueType" : "BASE_NUMBER"
-			},
-			"spell2" : {
-				"type" : "OPENING_BATTLE_SPELL",
-				"subtype" : "spell.bloodlust",
-				"val" : 50,
-				"valueType" : "BASE_NUMBER"
-			},
-			"spell4" : {
-				"type" : "OPENING_BATTLE_SPELL",
-				"subtype" : "spell.counterstrike",
-				"val" : 50,
-				"valueType" : "BASE_NUMBER"
-			},
-			"spell3" : {
-				"type" : "OPENING_BATTLE_SPELL",
-				"subtype" : "spell.fireShield",
-				"val" : 50,
-				"valueType" : "BASE_NUMBER"
 			}
 		}
 	},
+
 	"hota.artifacts:pendantOfReflection" : {
 		"fusedComponents" : true,
-		"bonuses#override" : {
+		"bonuses" : {
 			"magicResistance" : {
-				"type" : "MAGIC_RESISTANCE",
-				"val" : 50,
-				"valueType" : "BASE_NUMBER"
+				"val" : 50
 			}
 		}
 	}

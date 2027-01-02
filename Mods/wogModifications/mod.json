@@ -3,24 +3,19 @@
 	"description" : "Disabled some WoG creatures present in other mods.",
 	"modType" : "Mechanics",
 	"author" : "krs",
-	"contact" : "",
 	"version" : "0.1",
 	"downloadSize" : 0.08,
-	"compatibility" :
-	{
-		"min" : "1.5.5"
+	"compatibility" : {
+		"min" : "1.8.0"
 	},
-	"depends" :
-	[
+	"depends" : [
 		"wake-of-gods.creatures",
 		"wake-of-gods.woggraphicfix.wf_creatures"
 	],
-	"creatures" :
-	[
+	"creatures" : [
 		"config/creaturesDisables.json"
 	],
-	"objects" :
-	[
+	"objects" : [
 		"config/objectsDisables.json"
 	]
 }

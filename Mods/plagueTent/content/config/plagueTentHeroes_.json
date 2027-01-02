@@ -1,8 +1,6 @@
 {
-	"andruids-expansion.plaguetent:bubonic" :
-	{
-		"army" :
-		[
+	"andruids-expansion.plaguetent:bubonic" : {
+		"army" : [
 			{
 				"creature" : "zombieLord",
 				"min" : 3,

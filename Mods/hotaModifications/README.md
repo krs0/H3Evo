@@ -34,6 +34,3 @@ File: `content/config/heroesChanges.json`
 |---|---|
 | 14-20 `pikeman` + 5-7 `archer` + 4-5 `griffin` | `hota.heroes:beatrice` |
 | 16-22 `centaur` + 4-6 `dwarf` + 3-4 `woodElf` | `hota.interference:giselle` |
-
-## Creatures
-File: `content/config/creaturesChanges.json`. The Leprechaun has 190 fight value and 190 AI value, the same as in HotA.

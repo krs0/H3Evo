@@ -1,6 +1,5 @@
 {
-	"hero.forge2k.cyb_deckard2k.specialty.description": "Otrzymuje 5% premii do efektu Płatnerstwa za każdy poziom bohatera.",
-	"hero.forge2k.tp_charity2k.specialty.description": "Otrzymuje 5% premii do efektu Talentu magicznego za każdy poziom bohatera.",
-	"hero.forge2k.tp_everest2k.specialty.description": "Otrzymuje 10% premii do efektu Mistycyzmu za każdy poziom bohatera.",
-	"hero.forge2k.tp_sheikleen2k.specialty.description": "Otrzymuje 5% premii do efektu Inteligencji za każdy poziom bohatera."
+	"hero.forge2k.cyb_deckard2k.specialty.description" : "Otrzymuje 5% premii do efektu Płatnerstwa za każdy poziom bohatera.",
+	"hero.forge2k.tp_charity2k.specialty.description" : "Otrzymuje 5% premii do efektu Talentu magicznego za każdy poziom bohatera.",
+	"hero.forge2k.tp_sheikleen2k.specialty.description" : "Otrzymuje 5% premii do efektu Inteligencji za każdy poziom bohatera."
 }

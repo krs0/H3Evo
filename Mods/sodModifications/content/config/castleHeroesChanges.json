@@ -1,7 +1,5 @@
 {
-
-	"core:orrin" :
-	{
+	"core:orrin" : {
 		"army" : [
 			{
 				"creature" : "pikeman",
@@ -21,8 +19,7 @@
 		]
 	},
 
-	"core:valeska" :
-	{
+	"core:valeska" : {
 		"army" : [
 			{
 				"creature" : "archer",
@@ -42,8 +39,7 @@
 		]
 	},
 
-	"core:edric" :
-	{
+	"core:edric" : {
 		"army" : [
 			{
 				"creature" : "pikeman",
@@ -63,29 +59,7 @@
 		]
 	},
 
-	"core:sylvia" :
-	{
-		"army" : [
-			{
-				"creature" : "pikeman",
-				"min" : 14,
-				"max" : 20
-			},
-			{
-				"creature" : "archer",
-				"min" : 5,
-				"max" : 7
-			},
-			{
-				"creature" : "griffin",
-				"min" : 4,
-				"max" : 5
-			}
-		]
-	},
-
-	"core:lordHaart" :
-	{
+	"core:sylvia" : {
 		"army" : [
 			{
 				"creature" : "pikeman",
@@ -105,8 +79,7 @@
 		]
 	},
 
-	"core:sorsha" :
-	{
+	"core:lordHaart" : {
 		"army" : [
 			{
 				"creature" : "pikeman",
@@ -126,29 +99,7 @@
 		]
 	},
 
-	"core:christian" :
-	{
-		"army" : [
-			{
-				"creature" : "pikeman",
-				"min" : 14,
-				"max" : 20
-			},
-			{
-			   "creature" : "ballista",
-			   "max" : 1,
-			   "min" : 1
-		   },
-			{
-				"creature" : "griffin",
-				"min" : 4,
-				"max" : 5
-			}
-		]
-	},
-
-	"core:tyris" :
-	{
+	"core:sorsha" : {
 		"army" : [
 			{
 				"creature" : "pikeman",
@@ -168,8 +119,7 @@
 		]
 	},
 
-	"core:rion" :
-	{
+	"core:christian" : {
 		"army" : [
 			{
 				"creature" : "pikeman",
@@ -177,30 +127,9 @@
 				"max" : 20
 			},
 			{
-			   "creature" : "firstAidTent",
-			   "max" : 1,
-			   "min" : 1
-		   },
-			{
-				"creature" : "griffin",
-				"min" : 4,
-				"max" : 5
-			}
-		]
-	},
-
-	"core:adela" :
-	{
-		"army" : [
-			{
-				"creature" : "pikeman",
-				"min" : 14,
-				"max" : 20
-			},
-			{
-				"creature" : "archer",
-				"min" : 5,
-				"max" : 7
+				"creature" : "ballista",
+				"min" : 1,
+				"max" : 1
 			},
 			{
 				"creature" : "griffin",
@@ -210,8 +139,7 @@
 		]
 	},
 
-	"core:cuthbert" :
-	{
+	"core:tyris" : {
 		"army" : [
 			{
 				"creature" : "pikeman",
@@ -231,8 +159,27 @@
 		]
 	},
 
-	"core:adelaide" :
-	{
+	"core:rion" : {
+		"army" : [
+			{
+				"creature" : "pikeman",
+				"min" : 14,
+				"max" : 20
+			},
+			{
+				"creature" : "firstAidTent",
+				"min" : 1,
+				"max" : 1
+			},
+			{
+				"creature" : "griffin",
+				"min" : 4,
+				"max" : 5
+			}
+		]
+	},
+
+	"core:adela" : {
 		"army" : [
 			{
 				"creature" : "pikeman",
@@ -252,8 +199,7 @@
 		]
 	},
 
-	"core:ingham" :
-	{
+	"core:cuthbert" : {
 		"army" : [
 			{
 				"creature" : "pikeman",
@@ -273,8 +219,7 @@
 		]
 	},
 
-	"core:sanya" :
-	{
+	"core:adelaide" : {
 		"army" : [
 			{
 				"creature" : "pikeman",
@@ -294,8 +239,7 @@
 		]
 	},
 
-	"core:loynis" :
-	{
+	"core:ingham" : {
 		"army" : [
 			{
 				"creature" : "pikeman",
@@ -315,8 +259,47 @@
 		]
 	},
 
-	"core:caitlin" :
-	{
+	"core:sanya" : {
+		"army" : [
+			{
+				"creature" : "pikeman",
+				"min" : 14,
+				"max" : 20
+			},
+			{
+				"creature" : "archer",
+				"min" : 5,
+				"max" : 7
+			},
+			{
+				"creature" : "griffin",
+				"min" : 4,
+				"max" : 5
+			}
+		]
+	},
+
+	"core:loynis" : {
+		"army" : [
+			{
+				"creature" : "pikeman",
+				"min" : 14,
+				"max" : 20
+			},
+			{
+				"creature" : "archer",
+				"min" : 5,
+				"max" : 7
+			},
+			{
+				"creature" : "griffin",
+				"min" : 4,
+				"max" : 5
+			}
+		]
+	},
+
+	"core:caitlin" : {
 		"army" : [
 			{
 				"creature" : "pikeman",

@@ -1,6 +1,5 @@
 {
-	"core:fiur":
-	{
+	"core:fiur" : {
 		"army" : [
 			{
 				"creature" : "pixie",
@@ -20,8 +19,7 @@
 		]
 	},
 
-	"core:ignissa":
-	{
+	"core:ignissa" : {
 		"army" : [
 			{
 				"creature" : "pixie",
@@ -41,29 +39,27 @@
 		]
 	},
 
-	"core:lacus" :
-	{
+	"core:lacus" : {
 		"army" : [
-		{
-			"creature" : "pixie",
-			"min" : 15,
-			"max" : 25
-		},
-		{
-			"creature" : "waterElemental",
-			"min" : 3,
-			"max" : 5
-		},
-		{
-			"creature" : "waterElemental",
-			"min" : 3,
-			"max" : 4
-		}
-	]
-},
+			{
+				"creature" : "pixie",
+				"min" : 15,
+				"max" : 25
+			},
+			{
+				"creature" : "waterElemental",
+				"min" : 3,
+				"max" : 5
+			},
+			{
+				"creature" : "waterElemental",
+				"min" : 3,
+				"max" : 4
+			}
+		]
+	},
 
-"core:kalt" :
-	{
+	"core:kalt" : {
 		"army" : [
 			{
 				"creature" : "pixie",

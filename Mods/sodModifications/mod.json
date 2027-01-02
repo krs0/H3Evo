@@ -3,15 +3,12 @@
 	"description" : "Various changes to SoD, mainly balance but not only",
 	"modType" : "Mechanics",
 	"author" : "krs",
-	"contact" : "",
 	"version" : "0.1",
 	"downloadSize" : 0.08,
-	"compatibility" :
-	{
-		"min" : "1.5.5"
+	"compatibility" : {
+		"min" : "1.8.0"
 	},
-	"depends" :
-	[
+	"depends" : [
 		"hota.gamebalance",
 		"tides-of-war.alternative-creatures"
 	],
@@ -26,33 +23,27 @@
 		"hota.lessrandomstart",
 		"tides-of-war.hota-building-patch"
 	],
-	"heroes" :
-	[
-		"config/heroesChanges.json",
-		"config/castleHeroesChanges.json",
-		"config/rampartHeroesChanges.json",
-		"config/infernoHeroesChanges.json",
-		"config/fortressHeroesChanges.json",
-		"config/strongholdHeroesChanges.json",
-		"config/confluxHeroesChanges.json"
+	"factions" : [
+		"config/buildingsChanges.json"
 	],
 	"heroClasses" : [
 		"config/heroClassesChanges.json"
 	],
-	"creatures" :
-	[
+	"heroes" : [
+		"config/heroesChanges.json",
+		"config/castleHeroesChanges.json",
+		"config/rampartHeroesChanges.json",
+		"config/fortressHeroesChanges.json",
+		"config/strongholdHeroesChanges.json",
+		"config/confluxHeroesChanges.json"
+	],
+	"creatures" : [
 		"config/creaturesChanges.json"
 	],
-	"factions" :
-	[
-		"config/buildingsChanges.json"
-	],
-	"terrains" :
-	[
-		"config/terrainsChanges.json"
-	],
-	"artifacts" :
-	[
+	"artifacts" : [
 		"config/artifactsChanges.json"
+	],
+	"terrains" : [
+		"config/terrainsChanges.json"
 	]
 }

@@ -1,27 +1,5 @@
 {
-	"hota.heroes:kinkeria" :
-	{
-		"army" : [
-			{
-				"creature" : "gnoll",
-				"min" : 18,
-				"max" : 24
-			},
-			{
-				"creature" : "lizardman",
-				"min" : 5,
-				"max" : 7
-			},
-			{
-				"creature" : "serpentFly",
-				"min" : 4,
-				"max" : 5
-			}
-		]
-	},
-	
-	"core:adrienne" :
-	{
+	"hota.heroes:kinkeria" : {
 		"army" : [
 			{
 				"creature" : "gnoll",
@@ -41,8 +19,7 @@
 		]
 	},
 
-	"core:alkin" :
-	{
+	"core:adrienne" : {
 		"army" : [
 			{
 				"creature" : "gnoll",
@@ -62,8 +39,7 @@
 		]
 	},
 
-	"core:andra" :
-	{
+	"core:alkin" : {
 		"army" : [
 			{
 				"creature" : "gnoll",
@@ -83,8 +59,7 @@
 		]
 	},
 
-	"core:broghild" :
-	{
+	"core:andra" : {
 		"army" : [
 			{
 				"creature" : "gnoll",
@@ -103,8 +78,28 @@
 			}
 		]
 	},
-	"core:bron" :
-	{
+
+	"core:broghild" : {
+		"army" : [
+			{
+				"creature" : "gnoll",
+				"min" : 18,
+				"max" : 24
+			},
+			{
+				"creature" : "lizardman",
+				"min" : 5,
+				"max" : 7
+			},
+			{
+				"creature" : "serpentFly",
+				"min" : 4,
+				"max" : 5
+			}
+		]
+	},
+
+	"core:bron" : {
 		"army" : [
 			{
 				"creature" : "gnoll",
@@ -124,8 +119,7 @@
 		]
 	},
 
-	"core:drakon" :
-	{
+	"core:drakon" : {
 		"army" : [
 			{
 				"creature" : "gnoll",
@@ -145,8 +139,7 @@
 		]
 	},
 
-	"core:gerwulf" :
-	{
+	"core:gerwulf" : {
 		"army" : [
 			{
 				"creature" : "gnoll",
@@ -166,8 +159,7 @@
 		]
 	},
 
-	"core:korbac" :
-	{
+	"core:korbac" : {
 		"army" : [
 			{
 				"creature" : "gnoll",
@@ -187,29 +179,7 @@
 		]
 	},
 
-	"core:merist" :
-	{
-		"army" : [
-			{
-				"creature" : "gnoll",
-				"min" : 18,
-				"max" : 24
-			},
-			{
-				"creature" : "lizardman",
-				"min" : 5,
-				"max" : 7
-			},
-			{
-				"creature" : "serpentFly",
-				"min" : 4,
-				"max" : 5
-			}
-		]
-	},
-
-	"core:mirlanda" :
-	{
+	"core:merist" : {
 		"army" : [
 			{
 				"creature" : "gnoll",
@@ -229,8 +199,7 @@
 		]
 	},
 
-	"core:rosic" :
-	{
+	"core:mirlanda" : {
 		"army" : [
 			{
 				"creature" : "gnoll",
@@ -250,8 +219,7 @@
 		]
 	},
 
-	"core:styg" :
-	{
+	"core:rosic" : {
 		"army" : [
 			{
 				"creature" : "gnoll",
@@ -271,8 +239,7 @@
 		]
 	},
 
-	"core:tazar" :
-	{
+	"core:styg" : {
 		"army" : [
 			{
 				"creature" : "gnoll",
@@ -292,8 +259,7 @@
 		]
 	},
 
-	"core:tiva" :
-	{
+	"core:tazar" : {
 		"army" : [
 			{
 				"creature" : "gnoll",
@@ -313,8 +279,27 @@
 		]
 	},
 
-	"core:verdish" :
-	{
+	"core:tiva" : {
+		"army" : [
+			{
+				"creature" : "gnoll",
+				"min" : 18,
+				"max" : 24
+			},
+			{
+				"creature" : "lizardman",
+				"min" : 5,
+				"max" : 7
+			},
+			{
+				"creature" : "serpentFly",
+				"min" : 4,
+				"max" : 5
+			}
+		]
+	},
+
+	"core:verdish" : {
 		"army" : [
 			{
 				"creature" : "gnoll",
@@ -334,8 +319,7 @@
 		]
 	},
 
-	"core:voy" :
-	{
+	"core:voy" : {
 		"army" : [
 			{
 				"creature" : "gnoll",
@@ -354,9 +338,8 @@
 			}
 		]
 	},
-	
-	"core:wystan" :
-	{
+
+	"core:wystan" : {
 		"army" : [
 			{
 				"creature" : "lizardman",

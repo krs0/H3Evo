@@ -1,6 +1,5 @@
 {
-	"core:lava" :
-	{
+	"core:lava" : {
 		"moveCost" : 125
 	}
 }

@@ -1,7 +1,6 @@
 {
 	// Had Basic Wisdom and Basic Eagle Eye
-	"core:ash" :
-	{
+	"core:ash" : {
 		"skills" : [
 			{
 				"skill" : "wisdom",
@@ -24,44 +23,22 @@
 		]
 	},
 
-	"core:straker" :
-	{
+	"core:piquedram" : {
 		"army" : [
 			{
-				"creature" : "walkingDead",
-				"min" : 6,
-				"max" : 8
+				"creature" : "stoneGargoyle",
+				"min" : 7,
+				"max" : 9
 			},
 			{
-				"creature" : "walkingDead",
-				"min" : 6,
-				"max" : 8
+				"creature" : "stoneGargoyle",
+				"min" : 7,
+				"max" : 9
 			},
 			{
-				"creature" : "walkingDead",
-				"min" : 6,
-				"max" : 8
-			}
-		]
-	},
-
-	"core:piquedram" :
-	{
-		"army": [
-			{
-				"creature": "stoneGargoyle",
-				"min": 7,
-				"max": 9
-			},
-			{
-				"creature": "stoneGargoyle",
-				"min": 7,
-				"max": 9
-			},
-			{
-				"creature": "stoneGargoyle",
-				"min": 7,
-				"max": 9
+				"creature" : "stoneGargoyle",
+				"min" : 7,
+				"max" : 9
 			}
 		]
 	}

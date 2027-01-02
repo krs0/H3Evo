@@ -1,23 +1,19 @@
 {
-	"softDepends" : [
-		"hota.gamebalance.artifacts"
-	],
 	"name" : "Fused Artifacts SoD",
-	"description" : "Fused artifacts for Heroes 3 SoD", 
+	"description" : "Fused artifacts for Heroes 3 SoD",
 	"modType" : "Compatibility",
 	"author" : "Krs",
-	"contact" : "",
 	"licenseName" : "Creative Commons Attribution-ShareAlike",
 	"licenseURL" : "http://creativecommons.org/licenses/by-sa/4.0/deed",
 	"version" : "0.0.1",
 	"downloadSize" : 0.01,
-	"compatibility" :
-	{
-		"min" : "1.6.0"
+	"compatibility" : {
+		"min" : "1.8.0"
 	},
-	"artifacts" :
-	[
-		"config/fusedArtifacts"
+	"softDepends" : [
+		"hota.gamebalance.artifacts"
+	],
+	"artifacts" : [
+		"config/fusedArtifacts.json"
 	]
 }
-

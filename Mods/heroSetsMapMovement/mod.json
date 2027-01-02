@@ -1,0 +1,127 @@
+{
+	"name" : "Hero Sets Map Movement",
+	"description" : "Movement of heroes on land and at sea depends on their faction and level instead of the speed of their slowest creature.",
+	"modType" : "Mechanics",
+	"author" : "krs",
+	"licenseName" : "GNU General Public License v3.0",
+	"licenseURL" : "https://www.gnu.org/licenses/gpl-3.0.html",
+	"version" : "1.0.0",
+	"downloadSize" : 0.01,
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"settings" : {
+		"heroes" : {
+			// Single value: same base movement for any creature speed.
+			"movementPointsLand" : [ 1535 ],
+			"movementPointsSea" : [ 1485 ]
+		},
+		"bonuses" : {
+			"perHero" : {
+				// Movement points on land for each hero level
+				"levelMovement" : {
+					"type" : "MOVEMENT",
+					"subtype" : "heroMovementLand",
+					"val" : 15,
+					"valueType" : "BASE_NUMBER",
+					"updater" : "TIMES_HERO_LEVEL"
+				},
+				// Difference from the average on land for each faction. Factions without a bonus are average
+				"towerMovement" : {
+					"type" : "MOVEMENT",
+					"subtype" : "heroMovementLand",
+					"val" : -50,
+					"valueType" : "BASE_NUMBER",
+					"limiters" : [ { "type" : "FACTION_LIMITER", "faction" : "tower" } ]
+				},
+				"necropolisMovement" : {
+					"type" : "MOVEMENT",
+					"subtype" : "heroMovementLand",
+					"val" : -100,
+					"valueType" : "BASE_NUMBER",
+					"limiters" : [ { "type" : "FACTION_LIMITER", "faction" : "necropolis" } ]
+				},
+				"dungeonMovement" : {
+					"type" : "MOVEMENT",
+					"subtype" : "heroMovementLand",
+					"val" : 50,
+					"valueType" : "BASE_NUMBER",
+					"limiters" : [ { "type" : "FACTION_LIMITER", "faction" : "dungeon" } ]
+				},
+				"strongholdMovement" : {
+					"type" : "MOVEMENT",
+					"subtype" : "heroMovementLand",
+					"val" : 100,
+					"valueType" : "BASE_NUMBER",
+					"limiters" : [ { "type" : "FACTION_LIMITER", "faction" : "stronghold" } ]
+				},
+				"fortressMovement" : {
+					"type" : "MOVEMENT",
+					"subtype" : "heroMovementLand",
+					"val" : -50,
+					"valueType" : "BASE_NUMBER",
+					"limiters" : [ { "type" : "FACTION_LIMITER", "faction" : "fortress" } ]
+				},
+				"confluxMovement" : {
+					"type" : "MOVEMENT",
+					"subtype" : "heroMovementLand",
+					"val" : 50,
+					"valueType" : "BASE_NUMBER",
+					"limiters" : [ { "type" : "FACTION_LIMITER", "faction" : "conflux" } ]
+				},
+
+				// Movement points at sea for each hero level
+				"levelMovementSea" : {
+					"type" : "MOVEMENT",
+					"subtype" : "heroMovementSea",
+					"val" : 15,
+					"valueType" : "BASE_NUMBER",
+					"updater" : "TIMES_HERO_LEVEL"
+				},
+				// Difference from the average at sea for each faction. Factions without a bonus are average
+				"fortressMovementSea" : {
+					"type" : "MOVEMENT",
+					"subtype" : "heroMovementSea",
+					"val" : 100,
+					"valueType" : "BASE_NUMBER",
+					"limiters" : [ { "type" : "FACTION_LIMITER", "faction" : "fortress" } ]
+				},
+				"castleMovementSea" : {
+					"type" : "MOVEMENT",
+					"subtype" : "heroMovementSea",
+					"val" : 50,
+					"valueType" : "BASE_NUMBER",
+					"limiters" : [ { "type" : "FACTION_LIMITER", "faction" : "castle" } ]
+				},
+				"confluxMovementSea" : {
+					"type" : "MOVEMENT",
+					"subtype" : "heroMovementSea",
+					"val" : 50,
+					"valueType" : "BASE_NUMBER",
+					"limiters" : [ { "type" : "FACTION_LIMITER", "faction" : "conflux" } ]
+				},
+				"strongholdMovementSea" : {
+					"type" : "MOVEMENT",
+					"subtype" : "heroMovementSea",
+					"val" : -100,
+					"valueType" : "BASE_NUMBER",
+					"limiters" : [ { "type" : "FACTION_LIMITER", "faction" : "stronghold" } ]
+				},
+				"dungeonMovementSea" : {
+					"type" : "MOVEMENT",
+					"subtype" : "heroMovementSea",
+					"val" : -50,
+					"valueType" : "BASE_NUMBER",
+					"limiters" : [ { "type" : "FACTION_LIMITER", "faction" : "dungeon" } ]
+				},
+				"infernoMovementSea" : {
+					"type" : "MOVEMENT",
+					"subtype" : "heroMovementSea",
+					"val" : -100,
+					"valueType" : "BASE_NUMBER",
+					"limiters" : [ { "type" : "FACTION_LIMITER", "faction" : "inferno" } ]
+				}
+			}
+		}
+	}
+}

@@ -1,11 +1,10 @@
 {
-	"core:oris" :
-	{
+	"core:oris" : {
 		"army" : [
 			{
-				"creature": "goblin",
-				"min": 20,
-				"max": 26
+				"creature" : "goblin",
+				"min" : 20,
+				"max" : 26
 			},
 			{
 				"creature" : "goblinWolfRider",
@@ -13,20 +12,19 @@
 				"max" : 7
 			},
 			{
-				"creature": "orc",
-				"min": 4,
-				"max": 6
+				"creature" : "orc",
+				"min" : 4,
+				"max" : 6
 			}
 		]
 	},
-	
-	"core:yog" :
-	{
+
+	"core:yog" : {
 		"army" : [
 			{
-				"creature": "goblin",
-				"min": 20,
-				"max": 26
+				"creature" : "goblin",
+				"min" : 20,
+				"max" : 26
 			},
 			{
 				"creature" : "goblinWolfRider",
@@ -34,20 +32,19 @@
 				"max" : 7
 			},
 			{
-				"creature": "orc",
-				"min": 4,
-				"max": 6
+				"creature" : "orc",
+				"min" : 4,
+				"max" : 6
 			}
 		]
 	},
-	
-	"core:gurnisson" :
-	{
+
+	"core:gurnisson" : {
 		"army" : [
 			{
-				"creature": "goblin",
-				"min": 20,
-				"max": 26
+				"creature" : "goblin",
+				"min" : 20,
+				"max" : 26
 			},
 			{
 				"creature" : "ballista",
@@ -55,41 +52,39 @@
 				"max" : 1
 			},
 			{
-				"creature": "orc",
-				"min": 4,
-				"max": 6
+				"creature" : "orc",
+				"min" : 4,
+				"max" : 6
 			}
 		]
 	},
-	
-	"core:jabarkas" :
-	{
+
+	"core:jabarkas" : {
 		"army" : [
 			{
-				"creature": "goblin",
-				"min": 20,
-				"max": 26
+				"creature" : "goblin",
+				"min" : 20,
+				"max" : 26
 			},
 			{
-				"creature": "orc",
-				"min": 5,
-				"max": 6
+				"creature" : "orc",
+				"min" : 5,
+				"max" : 6
 			},
 			{
-				"creature": "orc",
-				"min": 5,
-				"max": 6
+				"creature" : "orc",
+				"min" : 5,
+				"max" : 6
 			}
 		]
 	},
-	
-	"core:shiva" :
-	{
+
+	"core:shiva" : {
 		"army" : [
 			{
-				"creature": "goblin",
-				"min": 20,
-				"max": 26
+				"creature" : "goblin",
+				"min" : 20,
+				"max" : 26
 			},
 			{
 				"creature" : "goblinWolfRider",
@@ -97,41 +92,39 @@
 				"max" : 7
 			},
 			{
-				"creature": "orc",
-				"min": 4,
-				"max": 6
+				"creature" : "orc",
+				"min" : 4,
+				"max" : 6
 			}
 		]
 	},
-	
-	"core:gretchin" :
-	{
+
+	"core:gretchin" : {
 		"army" : [
 			{
-				"creature": "goblin",
-				"min": 20,
-				"max": 26
+				"creature" : "goblin",
+				"min" : 20,
+				"max" : 26
 			},
 			{
-				"creature": "goblin",
-				"min": 20,
-				"max": 26
+				"creature" : "goblin",
+				"min" : 20,
+				"max" : 26
 			},
 			{
-				"creature": "goblin",
-				"min": 20,
-				"max": 26
+				"creature" : "goblin",
+				"min" : 20,
+				"max" : 26
 			}
 		]
 	},
-	
-	"core:krellion" :
-	{
+
+	"core:krellion" : {
 		"army" : [
 			{
-				"creature": "goblin",
-				"min": 20,
-				"max": 26
+				"creature" : "goblin",
+				"min" : 20,
+				"max" : 26
 			},
 			{
 				"creature" : "goblinWolfRider",
@@ -139,20 +132,19 @@
 				"max" : 7
 			},
 			{
-				"creature": "orc",
-				"min": 4,
-				"max": 6
+				"creature" : "orc",
+				"min" : 4,
+				"max" : 6
 			}
 		]
 	},
-	
-	"core:cragHack" :
-	{
+
+	"core:cragHack" : {
 		"army" : [
 			{
-				"creature": "goblin",
-				"min": 20,
-				"max": 26
+				"creature" : "goblin",
+				"min" : 20,
+				"max" : 26
 			},
 			{
 				"creature" : "goblinWolfRider",
@@ -160,20 +152,19 @@
 				"max" : 7
 			},
 			{
-				"creature": "orc",
-				"min": 4,
-				"max": 6
+				"creature" : "orc",
+				"min" : 4,
+				"max" : 6
 			}
 		]
 	},
-	
-	"core:gird" :
-	{
+
+	"core:gird" : {
 		"army" : [
 			{
-				"creature": "goblin",
-				"min": 20,
-				"max": 26
+				"creature" : "goblin",
+				"min" : 20,
+				"max" : 26
 			},
 			{
 				"creature" : "goblinWolfRider",
@@ -181,20 +172,19 @@
 				"max" : 7
 			},
 			{
-				"creature": "orc",
-				"min": 4,
-				"max": 6
+				"creature" : "orc",
+				"min" : 4,
+				"max" : 6
 			}
 		]
 	},
-	
-	"core:vey" :
-	{
+
+	"core:vey" : {
 		"army" : [
 			{
-				"creature": "goblin",
-				"min": 20,
-				"max": 26
+				"creature" : "goblin",
+				"min" : 20,
+				"max" : 26
 			},
 			{
 				"creature" : "goblinWolfRider",
@@ -202,20 +192,19 @@
 				"max" : 7
 			},
 			{
-				"creature": "orc",
-				"min": 4,
-				"max": 6
+				"creature" : "orc",
+				"min" : 4,
+				"max" : 6
 			}
 		]
 	},
-	
-	"core:dessa" :
-	{
+
+	"core:dessa" : {
 		"army" : [
 			{
-				"creature": "goblin",
-				"min": 20,
-				"max": 26
+				"creature" : "goblin",
+				"min" : 20,
+				"max" : 26
 			},
 			{
 				"creature" : "goblinWolfRider",
@@ -223,20 +212,19 @@
 				"max" : 7
 			},
 			{
-				"creature": "orc",
-				"min": 4,
-				"max": 6
+				"creature" : "orc",
+				"min" : 4,
+				"max" : 6
 			}
 		]
 	},
-	
-	"core:terek" :
-	{
+
+	"core:terek" : {
 		"army" : [
 			{
-				"creature": "goblin",
-				"min": 20,
-				"max": 26
+				"creature" : "goblin",
+				"min" : 20,
+				"max" : 26
 			},
 			{
 				"creature" : "goblinWolfRider",
@@ -244,20 +232,19 @@
 				"max" : 7
 			},
 			{
-				"creature": "orc",
-				"min": 4,
-				"max": 6
+				"creature" : "orc",
+				"min" : 4,
+				"max" : 6
 			}
 		]
 	},
-	
-	"core:zubin" :
-	{
+
+	"core:zubin" : {
 		"army" : [
 			{
-				"creature": "goblin",
-				"min": 20,
-				"max": 26
+				"creature" : "goblin",
+				"min" : 20,
+				"max" : 26
 			},
 			{
 				"creature" : "goblinWolfRider",
@@ -265,20 +252,19 @@
 				"max" : 7
 			},
 			{
-				"creature": "orc",
-				"min": 4,
-				"max": 6
+				"creature" : "orc",
+				"min" : 4,
+				"max" : 6
 			}
 		]
 	},
-	
-	"core:gundula" :
-	{
+
+	"core:gundula" : {
 		"army" : [
 			{
-				"creature": "goblin",
-				"min": 20,
-				"max": 26
+				"creature" : "goblin",
+				"min" : 20,
+				"max" : 26
 			},
 			{
 				"creature" : "goblinWolfRider",
@@ -286,20 +272,19 @@
 				"max" : 7
 			},
 			{
-				"creature": "orc",
-				"min": 4,
-				"max": 6
+				"creature" : "orc",
+				"min" : 4,
+				"max" : 6
 			}
 		]
 	},
-	
-	"core:saurug" :
-	{
+
+	"core:saurug" : {
 		"army" : [
 			{
-				"creature": "goblin",
-				"min": 20,
-				"max": 26
+				"creature" : "goblin",
+				"min" : 20,
+				"max" : 26
 			},
 			{
 				"creature" : "goblinWolfRider",
@@ -307,9 +292,9 @@
 				"max" : 7
 			},
 			{
-				"creature": "orc",
-				"min": 4,
-				"max": 6
+				"creature" : "orc",
+				"min" : 4,
+				"max" : 6
 			}
 		]
 	}

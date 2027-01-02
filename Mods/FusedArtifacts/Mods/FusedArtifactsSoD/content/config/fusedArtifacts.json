@@ -1,7 +1,7 @@
 {
 	"core:bowOfTheSharpshooter" : {
 		"fusedComponents" : true,
-		"bonuses#override" : {
+		"bonuses" : {
 			"archery" : {
 				"type" : "PERCENTAGE_DAMAGE_BOOST",
 				"subtype" : "damageTypeRanged",
@@ -16,170 +16,48 @@
 						"bonusSourceID" : "archery"
 					}
 				]
-			},
-			"freeShooting" : {
-				"type" : "FREE_SHOOTING",
-				"val" : 0,
-				"valueType" : "ADDITIVE_VALUE",
-				"limiters" : [
-					"SHOOTER_ONLY"
-				]
-			},
-			"noDistancePenalty" : {
-				"type" : "NO_DISTANCE_PENALTY",
-				"val" : 0,
-				"valueType" : "ADDITIVE_VALUE",
-				"limiters" : [
-					"SHOOTER_ONLY"
-				]
-			},
-			"noWallPenalty" : {
-				"type" : "NO_WALL_PENALTY",
-				"val" : 0,
-				"valueType" : "ADDITIVE_VALUE",
-				"limiters" : [
-					"SHOOTER_ONLY"
-				]
 			}
 		}
 	},
+
 	"core:cloakOfTheUndeadKing" : {
 		"fusedComponents" : true,
-		"bonuses#override" : {
+		"bonuses" : {
 			"necromancy" : {
 				"type" : "UNDEAD_RAISE_PERCENTAGE",
 				"val" : 30,
 				"valueType" : "ADDITIVE_VALUE"
-			},
-			"skeleton" : {
-				"type" : "IMPROVED_NECROMANCY",
-				"subtype" : "creature.skeleton",
-				"addInfo" : 0
-			},
-			"walkingDead" : {
-				"type" : "IMPROVED_NECROMANCY",
-				"subtype" : "creature.walkingDead",
-				"addInfo" : 1
-			},
-			"wight" : {
-				"type" : "IMPROVED_NECROMANCY",
-				"subtype" : "creature.wight",
-				"addInfo" : 2
-			},
-			"lich" : {
-				"type" : "IMPROVED_NECROMANCY",
-				"subtype" : "creature.lich",
-				"addInfo" : 3
 			}
 		}
 	},
+
 	"core:cornucopia" : {
-		"fusedComponents" : true,
-		"bonuses#override" : {
-			"mercury" : {
-				"type" : "GENERATE_RESOURCE",
-				"subtype" : "resource.mercury",
-				"val" : 4,
-				"valueType" : "BASE_NUMBER"
-			},
-			"sulfur" : {
-				"type" : "GENERATE_RESOURCE",
-				"subtype" : "resource.sulfur",
-				"val" : 4,
-				"valueType" : "BASE_NUMBER"
-			},
-			"crystal" : {
-				"type" : "GENERATE_RESOURCE",
-				"subtype" : "resource.crystal",
-				"val" : 4,
-				"valueType" : "BASE_NUMBER"
-			},
-			"gems" : {
-				"type" : "GENERATE_RESOURCE",
-				"subtype" : "resource.gems",
-				"val" : 4,
-				"valueType" : "BASE_NUMBER"
-			}
-		}
+		"fusedComponents" : true
 	},
+
 	"core:elixirOfLife" : {
 		"fusedComponents" : true,
-		"bonuses#override" : {
+		"bonuses" : {
 			"componentHealth" : {
 				"type" : "STACK_HEALTH",
 				"val" : 4,
 				"valueType" : "ADDITIVE_VALUE"
-			},
-			"health" : {
-				"type" : "STACK_HEALTH",
-				"val" : 25,
-				"valueType" : "PERCENT_TO_BASE",
-				"limiters" : [
-					"noneOf",
-					"IS_UNDEAD",
-					{
-						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType" : "NON_LIVING"
-					},
-					{
-						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType" : "MECHANICAL"
-					},
-					{
-						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType" : "GARGOYLE"
-					},
-					{
-						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType" : "SIEGE_WEAPON"
-					}
-				]
-			},
-			"regeneration" : {
-				"type" : "HP_REGENERATION",
-				"val" : 50,
-				"valueType" : "BASE_NUMBER",
-				"limiters" : [
-					"noneOf",
-					"IS_UNDEAD",
-					{
-						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType" : "NON_LIVING"
-					},
-					{
-						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType" : "MECHANICAL"
-					},
-					{
-						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType" : "GARGOYLE"
-					},
-					{
-						"type" : "HAS_ANOTHER_BONUS_LIMITER",
-						"bonusType" : "SIEGE_WEAPON"
-					}
-				]
 			}
 		}
 	},
+
 	"core:ringOfTheMagi" : {
 		"fusedComponents" : true,
-		"bonuses#override" : {
+		"bonuses" : {
 			"duration" : {
-				"type" : "SPELL_DURATION",
-				"val" : 56,
-				"valueType" : "BASE_NUMBER"
+				"val" : 56
 			}
 		}
 	},
+
 	"core:statueOfLegion" : {
 		"fusedComponents" : true,
-		"bonuses#override" : {
-			"growth" : {
-				"type" : "CREATURE_GROWTH_PERCENT",
-				"val" : 50,
-				"propagator" : "PLAYER"
-			},
+		"bonuses" : {
 			"growthLevel2" : {
 				"type" : "CREATURE_GROWTH",
 				"subtype" : "creatureLevel2",
@@ -212,14 +90,8 @@
 			}
 		}
 	},
+
 	"core:wizardsWell" : {
-		"fusedComponents" : true,
-		"bonuses#override" : {
-			"mana" : {
-				"type" : "MANA_PERCENTAGE_REGENERATION",
-				"val" : 100,
-				"valueType" : "BASE_NUMBER"
-			}
-		}
+		"fusedComponents" : true
 	}
 }

@@ -1,10 +1,7 @@
 {
-	"andruids-expansion.plaguetent:plagueTent" :
-	{
-		"abilities" :
-		{
+	"andruids-expansion.plaguetent:plagueTent" : {
+		"abilities" : {
 			"poisonCasting" : null // no more poison from Plague Tent
 		}
 	}
 }
-

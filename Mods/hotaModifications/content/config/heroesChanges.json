@@ -1,6 +1,5 @@
 {
-	"hota.heroes:beatrice" :
-	{
+	"hota.heroes:beatrice" : {
 		"army" : [
 			{
 				"creature" : "pikeman",
@@ -20,8 +19,7 @@
 		]
 	},
 
-	"hota.interference:giselle" :
-	{
+	"hota.interference:giselle" : {
 		"army" : [
 			{
 				"creature" : "centaur",

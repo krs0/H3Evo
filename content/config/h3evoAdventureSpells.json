@@ -1,28 +1,25 @@
 {
-	"core:dimensionDoor": {
-		"levels": {
-			"base": {
-				"adventureEffect": {
-					"castsPerDay": 1,
-					"castsPerDayXL": 2,
-					"ignoreFow": false,
-					"exposeFow": true,
-					"waterLandFailureTakesPoints": false
+	"core:dimensionDoor" : {
+		"levels" : {
+			"base" : {
+				"adventureEffect" : {
+					"castsPerDayXL" : 2,
+					"ignoreFow" : false
 				}
 			},
-			"basic": {
-				"adventureEffect": {
-					"castsPerDay": 1
+			"basic" : {
+				"adventureEffect" : {
+					"castsPerDay" : 1
 				}
 			},
-			"advanced": {
-				"adventureEffect": {
-					"castsPerDay": 1
+			"advanced" : {
+				"adventureEffect" : {
+					"castsPerDay" : 1
 				}
 			},
-			"expert": {
-				"adventureEffect": {
-					"castsPerDay": 2
+			"expert" : {
+				"adventureEffect" : {
+					"castsPerDay" : 2
 				}
 			}
 		}

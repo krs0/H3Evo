@@ -1,4 +1,18 @@
 {
+	"name" : "Modifications to HotA",
+	"description" : "Various changes to HotA, mainly balance but not only",
+	"modType" : "Mechanics",
+	"author" : "krs",
+	"version" : "0.1",
+	"downloadSize" : 0.08,
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"depends" : [
+		"hota.mapobjects",
+		"hota.neutralcreatures",
+		"tides-of-war.alternative-creatures"
+	],
 	"softDepends" : [
 		"hota.heroes",
 		"hota.interference",
@@ -7,34 +21,11 @@
 		"hota.lessrandomstart",
 		"hota.gamebalance.objects"
 	],
-	"name" : "Modifications to HotA",
-	"description" : "Various changes to HotA, mainly balance but not only",
-	"modType" : "Mechanics",
-	"author" : "krs",
-	"contact" : "",
-	"version" : "0.1",
-	"downloadSize" : 0.08,
-	"compatibility" :
-	{
-		"min" : "1.5.5"
-	},
-	"depends" :
-	[
-		"hota.mapobjects",
-		"hota.neutralcreatures",
-		"tides-of-war.alternative-creatures"
-	],
-	"objects" :
-	[
-		"config/experimentalShop.json",
-		"config/warehousesWithRandomQuantities.json"
-	],
-	"heroes" :
-	[
+	"heroes" : [
 		"config/heroesChanges.json"
 	],
-	"creatures" :
-	[
-		"config/creaturesChanges.json"
+	"objects" : [
+		"config/experimentalShop.json",
+		"config/warehousesWithRandomQuantities.json"
 	]
 }

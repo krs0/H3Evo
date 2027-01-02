@@ -1,6 +1,5 @@
 {
-	"hero.forge2k.cyb_deckard2k.specialty.description": "Навичка \"Захист\" покращується на 5% за кожен рівень.",
-	"hero.forge2k.tp_charity2k.specialty.description": "Навичка \"Чародійство\" покращується на 5% за кожен рівень.",
-	"hero.forge2k.tp_everest2k.specialty.description": "Навичка \"Містицизм\" покращується на 10% за кожен рівень.",
-	"hero.forge2k.tp_sheikleen2k.specialty.description": "Навичка \"Інтелект\" покращується на 5% за кожен рівень."
+	"hero.forge2k.cyb_deckard2k.specialty.description" : "Навичка \"Захист\" покращується на 5% за кожен рівень.",
+	"hero.forge2k.tp_charity2k.specialty.description" : "Навичка \"Чародійство\" покращується на 5% за кожен рівень.",
+	"hero.forge2k.tp_sheikleen2k.specialty.description" : "Навичка \"Інтелект\" покращується на 5% за кожен рівень."
 }

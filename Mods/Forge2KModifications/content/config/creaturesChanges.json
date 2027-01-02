@@ -1,171 +1,89 @@
 {
-	"forge2k:gruntSoldier2k" :
-	{
+	"forge2k:gruntSoldier2k" : {
 		"cost" : {
 			"gold" : 70
 		},
-		"growth" : 12,
-		"aiValue" : 90
+		"aiValue" : 90,
+		"growth" : 12
 	},
 
-	"forge2k:footSoldier2k" :
-	{
+	"forge2k:footSoldier2k" : {
 		"cost" : {
 			"gold" : 100
 		},
-		"growth" : 12,
-		"aiValue" : 110
+		"aiValue" : 110,
+		"growth" : 12
 	},
 
-	"forge2k:pyro2k" :
-	{
-		"growth" : 5,
-		"aiValue" : 360
+	"forge2k:pyro2k" : {
+		"aiValue" : 360,
+		"growth" : 5
 	},
 
-	"forge2k:pyromaniac2k" :
-	{
-		"growth" : 5,
-		"aiValue" : 400
+	"forge2k:pyromaniac2k" : {
+		"aiValue" : 400,
+		"growth" : 5
 	},
-	
-	"forge2k:stringer2k" :
-	{
-		"hitPoints" : 40,
+
+	"forge2k:stringer2k" : {
 		"cost" : {
 			"gold" : 500
 		},
+		"hitPoints" : 40,
 		"aiValue" : 800
 	},
 
-	"forge2k:bruiser2k" :
-	{
-		"hitPoints" : 50,
+	"forge2k:bruiser2k" : {
 		"cost" : {
 			"gold" : 650
 		},
+		"hitPoints" : 50,
 		"aiValue" : 900,
-		"abilities#override" :
-		{
-			"forgeMorale" :
-			{
-				"type" : "MORALE",
-				"val" : -1,
-				"propagator" : "HERO",
-				"limiters": [ 
-					"noneOf", 
-					{
-						"type" : "CREATURE_FACTION_LIMITER",
-						"faction" : "forge2k"
-					}
-				],
-				"stacking" : "Forge creatures",
-				"description" : "{Cyber Abomination}\nAny non-Forge2k unit in hero army has Morale lowered by one",
-				"icon" : "forge2k/icons/bonusIcons/cyberabo2.png"
-			}
+		"abilities" : {
+			"canShoot" : null,
+			"missilePower" : null,
+			"missileRain" : null
 		}
 	},
-	
-	"forge2k:jumpSoldier2k" :
-	{
+
+	"forge2k:jumpSoldier2k" : {
 		"aiValue" : 1300
 	},
-	
-	"forge2k:heavystringer2k" :
-	{
+
+	"forge2k:heavystringer2k" : {
 		"special" : true
 	},
-	
-	"forge2k:nagaHeavy2k" :
-	{
+
+	"forge2k:nagaHeavy2k" : {
 		"aiValue" : 3000
 	},
 
-	"forge2k:jumpTrooper2k" :
-	{
+	"forge2k:jumpTrooper2k" : {
 		"hitPoints" : 70,
 		"aiValue" : 1600
 	},
 
-	"forge2k:juggernaut2k" :
-	{
+	"forge2k:juggernaut2k" : {
 		"damage" : {
-			"min" : 45,
 			"max" : 60
 		},
 		"aiValue" : 7200,
-		"abilities#override" :
-		{
-			"mechanical" :
-			{
-				"type" : "NON_LIVING"
-			},
-			"forgeMorale" :
-			{
-				"type" : "MORALE",
-				"val" : -1,
-				"propagator" : "HERO",
-				"limiters": [ 
-					"noneOf",
-					{
-						"type" : "CREATURE_FACTION_LIMITER",
-						"faction" : "forge2k"
-					}
-				],
-				"stacking" : "Forge creatures",
-				"description" : "{Cyber Abomination}\nAny non-Forge2k unit in hero army has Morale lowered by one",
-				"icon" : "forge2k/icons/bonusIcons/cyberabo2.png"
-			},
-			"expSlayer" : {
-				"type" : "KING",
-				"val" : 3,
-				"valueType" : "ADDITIVE_VALUE"
-			}
+		"abilities" : {
+			"unlimited" : null
 		}
-		
 	},
 
-	"forge2k:dreadnought2k":
-	{
-		"hitPoints" : 400,
+	"forge2k:dreadnought2k" : {
 		"speed" : 10,
 		"attack" : 35,
 		"defense" : 35,
 		"damage" : {
-			"min" : 45,
 			"max" : 60
 		},
 		"fightValue" : 7635,
 		"aiValue" : 12000,
-		"abilities#override" :
-		{
-			"mechanical" : {
-				"type" : "NON_LIVING"
-			},
-			"unlimited" : {
-				"type" : "UNLIMITED_RETALIATIONS"
-			},
-			"forgeMorale" :
-			{
-				"type" : "MORALE",
-				"val" : -1,
-				"propagator" : "HERO",
-				"limiters": [
-					"noneOf",
-					{
-						"type" : "CREATURE_FACTION_LIMITER",
-						"faction" : "forge2k"
-					}
-				],
-				"stacking" : "Forge creatures",
-				"description" : "{Cyber Abomination}\nAny non-Forge2k unit in hero army has Morale lowered by one",
-				"icon" : "forge2k/icons/bonusIcons/cyberabo2.png"
-			},
-			"expSlayer" : { 
-				"type" : "KING",
-				"val" : 3,
-				"valueType" : "ADDITIVE_VALUE"
-			}
+		"abilities" : {
+			"onePunch" : null
 		}
 	}
 }

@@ -1,11 +1,7 @@
 {
-	"andruids-expansion.plaguetent:plagueTent" :
-	{
-		"text":
-		{
-			"description": "{Plague Tent}\r\n\r\nThe Plague Tent afflicts your enemies with disease."
+	"andruids-expansion.plaguetent:plagueTent" : {
+		"text" : {
+			"description" : "{Plague Tent}\r\n\r\nThe Plague Tent afflicts your enemies with disease."
 		}
 	}
 }
-
-

@@ -7,7 +7,7 @@ Balance changes to the creatures of Tides of War. Only its alternative and neutr
 - Mod id: `h3evo.towmodifications`
 - Depends on: `tides-of-war`, `tides-of-war.alternative-creatures`, `tides-of-war.neutral-creatures`
 
-*Before* is the last value set by the game or by a mod that loads earlier. `requires#override` replaces the whole list of requirements. `abilities#override` replaces all abilities of the creature.
+*Before* is the last value set by the game or by a mod that loads earlier. A new `requires` replaces the whole list of requirements. Abilities that are not listed stay as in ToW.
 
 ## Creatures
 File: `content/config/creaturesChanges.json`
@@ -18,7 +18,6 @@ File: `content/config/creaturesChanges.json`
 | `tides-of-war.alternative-creatures:mdtPaladin` | `growth` | `1` | `2` | ToW |
 | `tides-of-war.alternative-creatures:mdtDrakeGolem` | `cost.gold` | `2500` | `2000` | ToW |
 | `tides-of-war.alternative-creatures:mdtDragonGolem` | `cost.gold` | `5000` | `4000` | ToW |
-| `tides-of-war.alternative-creatures:mdtDragonGolem` | `cost.ore` | `2` | `2` | ToW |
 | `tides-of-war.alternative-creatures:mdtDragonGolem` | `speed` | `12` | `15` | ToW |
 | `tides-of-war.alternative-creatures:mdtQuetzalcouatl` | `speed` | `12` | `14` | ToW |
 | `tides-of-war.alternative-creatures:mdtQuetzalcouatl` | `aiValue` | `2050` | `1829` | ToW |
@@ -43,9 +42,11 @@ Abilities:
 | `mdtDragonGolem` | `magicResistance` | `SPELL_DAMAGE_REDUCTION` 50 | `MAGIC_RESISTANCE` 40 |
 | `mdtIllithid` | `castsCount`, `spellpower` | 1, 25 | 3, 80 |
 | `mdtAlhoon` | `castsCount`, `spellpower` | 2, 50 | 5, 160 |
-| `mdtAbyssalTriton` | `castLength` (Trawl) | 1 | 3 |
 
-`content/config/creaturesDisables.json` disables `tides-of-war.neutral-creatures:mdtDemilich`.
+`tides-of-war.neutral-creatures:mdtDemilich` is already disabled (`special`) in ToW.
+
+## Spells
+File: `content/config/spellsChanges.json`. Trawl (`mdtTrawl`) lasts 1 round instead of 3.
 
 ## Buildings
 File: `content/config/factionsChanges.json`
@@ -53,14 +54,6 @@ File: `content/config/factionsChanges.json`
 | Entity | Field | H3Evo | Before | Source |
 |---|---|---|---|---|
 | `core:castle` | `dwellingUpLvl7B.cost.gold` | `10000` | `5000` | ToW |
-| `core:castle` | `dwellingUpLvl7B.cost.ore` | `5` | `5` | ToW |
-| `core:castle` | `dwellingUpLvl7B.cost.wood` | `5` | `5` | ToW |
 | `core:castle` | `dwellingUpLvl7B.cost.gems` | `10` | `5` | ToW |
-| `core:tower` | `dwellingLvl7B.requires#override` | `["allOf", ["dwellingLvl3"], ["dwellingLvl4"], ["blacksmith"], ["noneOf", ["dwellingLvl7"]]]` | `["allOf", ["dwellingLvl3"], ["blacksmith"], ["noneOf", ["dwellingLvl7"]]]` | ToW |
+| `core:tower` | `dwellingLvl7B.requires` | `["allOf", ["dwellingLvl3"], ["dwellingLvl4"], ["blacksmith"], ["noneOf", ["dwellingLvl7"]]]` | `["allOf", ["dwellingLvl3"], ["blacksmith"], ["noneOf", ["dwellingLvl7"]]]` | ToW |
 | `core:dungeon` | `dwellingLvl5B.cost.gold` | `3000` | `1000` | ToW |
-| `core:dungeon` | `dwellingLvl5B.cost.ore` | `5` | `5` | ToW |
-
-## Files that are not loaded
-These files are in the folder, but `mod.json` does not load them, so they change nothing:
-- `heroesChanges.json`: starting armies for the heroes of Tides of War. H3Evo does not use these heroes.
-- `spellsChanges.json`: a Trawl that sets speed to -100% for one round

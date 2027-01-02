@@ -26,12 +26,6 @@ The Initiative mod is optional.
 
 ## General rules
 - Neutral creatures never join for free. When they join for gold, only 50% of the stack joins.
-- Spell research in the Mage Guild is enabled: 2 times per day for spell levels 1 to 4, once per day for level 5. Every research costs 1000 gold, plus this amount of mercury, sulfur, crystal and gems each:
-
-| Spell level | 1 | 2 | 3 | 4 | 5 |
-|---|---|---|---|---|---|
-| Each resource | 2 | 4 | 6 | 8 | 10 |
-
 - **Dimension Door:**
   - Once per day, or twice per day with Expert Air Magic. On XL maps with underground, and bigger ones, always twice per day.
   - Cannot be cast into the Fog of War
@@ -96,6 +90,24 @@ Exceptions:
 | Sheikleen (Intelligence) | Specialty gives 5% per level | 10% per level |
 
 Skills that are not listed stay as they were.
+
+### Map movement
+Movement of a hero on the map depends on the faction and level of the hero instead of the speed of the slowest creature in the army. At level 1 the base is 1550 points per day on land and 1500 at sea. Every level adds 15 points. Each faction differs from the base:
+
+| Faction | Land | Sea |
+|---|---|---|
+| Stronghold | +100 | -100 |
+| Dungeon | +50 | -50 |
+| Conflux | +50 | +50 |
+| Castle | 0 | +50 |
+| Rampart | 0 | 0 |
+| Inferno | 0 | -100 |
+| Tower | -50 | 0 |
+| Fortress | -50 | +100 |
+| Necropolis | -100 | 0 |
+| Other factions | 0 | 0 |
+
+Logistics, Navigation, artifacts, Stables and other movement bonuses are added as before. Start a new game for this to work: heroes in existing saves keep their old bonuses.
 
 ## Towns
 Only the changed parts of the price are listed. The rest of the price stays.
@@ -242,6 +254,7 @@ These combined artifacts take up only one slot. They cannot be taken apart anymo
 |---|---|
 | [Poison Tent](Mods/poisonTent/README.md) | Fortress war machine, Verdish |
 | [Plague Tent](Mods/plagueTent/README.md) | Necropolis war machine, Bubonic |
+| [Hero Sets Map Movement](Mods/heroSetsMapMovement/README.md) | Hero movement by faction and level |
 | [Map Objects](Mods/MapObjects/README.md) | Cursed Lamp, Mirage Lamp, Demon Domain |
 | [Fused Artifacts](Mods/FusedArtifacts/README.md) | One-slot combined artifacts |
 | [Modifications to SoD](Mods/sodModifications/README.md) | Original heroes, towns, creatures and artifacts |

@@ -1,24 +1,20 @@
 {
-	"poisonTent" :
-	{
+	"poisonTent" : {
 		"special" : true,
-		"name" :
-		{
+		"name" : {
 			"singular" : "Poison Tent",
 			"plural" : "Poison Tent"
 		},
 		"faction" : "neutral",
 		"level" : 0,
-		"cost" :
-		{
+		"cost" : {
 			"gold" : 1500
 		},
 		"hitPoints" : 125,
 		"speed" : 0,
 		"attack" : 0,
 		"defense" : 0,
-		"damage" :
-		{
+		"damage" : {
 			"min" : 0,
 			"max" : 0
 		},
@@ -26,44 +22,36 @@
 		"aiValue" : 2500,
 		"doubleWide" : true,
 		"growth" : 0,
-		"abilities" :
-		{
-			"warmachine" :
-			{
+		"abilities" : {
+			"warmachine" : {
 				"type" : "SIEGE_WEAPON"
 			},
-			"poisonCasting" :
-			{
+			"poisonCasting" : {
 				"type" : "SPELLCASTER",
 				"subtype" : "spell.poison"
 			},
-			"poisonDuration" :
-			{
+			"poisonDuration" : {
 				"type" : "CREATURE_ENCHANT_POWER",
 				"val" : 3
 			},
-			"casts" :
-			{
+			"casts" : {
 				"type" : "CASTS",
 				"val" : 6
 			}
 		},
-		"graphics" :
-		{
+		"graphics" : {
 			"animation" : "poisonTentBattle",
 			"iconSmall" : "poisonTentIconSmall",
 			"iconLarge" : "poisonTentIconLarge",
 			"map" : "poisonTentMap",
 			"timeBetweenFidgets" : 1,
-			"animationTime" :
-			{
+			"animationTime" : {
 				"walk" : 1.0,
 				"idle" : 10.0,
 				"attack" : 1.0
 			}
 		},
-		"sound" :
-		{
+		"sound" : {
 			"killed" : "FAIDKILL.wav",
 			"wince" : "FAIDWNCE.wav"
 		}

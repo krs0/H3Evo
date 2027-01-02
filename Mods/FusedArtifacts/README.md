@@ -8,13 +8,13 @@ Turns combined artifacts into fused ones. A fused artifact takes up one slot and
 - The HotA part depends on `hota.artifacts`
 
 ## How it works
-Each artifact sets `"fusedComponents" : true`. The game then ignores the bonuses of the parts, so `bonuses#override` lists the bonuses of the artifact and of all its parts together.
+Each artifact sets `"fusedComponents" : true`. The game then ignores the bonuses of the parts, so the bonuses of the parts are added to the artifact. Its own bonuses stay and are not repeated.
 
 | Artifact | Bonuses added from the parts |
 |---|---|
 | `core:bowOfTheSharpshooter` | Archery +30% |
 | `core:cloakOfTheUndeadKing` | Necromancy +30% |
-| `core:cornucopia` | 4 mercury, sulfur, crystal and gems per day |
+| `core:cornucopia` | nothing, the artifact already gives 4 mercury, sulfur, crystal and gems per day |
 | `core:elixirOfLife` | +4 health |
 | `core:ringOfTheMagi` | Spell duration 56 instead of 50 |
 | `core:statueOfLegion` | Creature growth +5, +4, +3, +2, +1 for levels 2 to 6 |

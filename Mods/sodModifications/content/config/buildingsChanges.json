@@ -3,50 +3,44 @@
 		"town" : {
 			"buildings" : {
 				"dwellingLvl3" : {
-					"requires#override" : ["dwellingLvl1"]
+					"requires" : [ "dwellingLvl1" ]
 				}
 			}
 		}
 	},
+
 	"core:rampart" : {
 		"town" : {
 			"buildings" : {
 				"dwellingLvl4" : {
 					"cost" : {
-						"gold" : 2000,
 						"crystal" : 5
 					}
 				},
 				"dwellingLvl6" : {
 					"cost" : {
-						"gold" : 4000,
-						"wood" : 5,
-						"ore" : 5,
 						"gems" : 5
 					}
 				},
 				"dwellingLvl7" : {
-					"requires#override" : [
-						"allOf",
-						[ "dwellingLvl6" ]
-					]
+					"requires" : [ "dwellingLvl6" ]
 				}
 			}
 		}
 	},
+
 	"core:inferno" : {
 		"town" : {
 			"buildings" : {
 				"special3" : { // Castle Gate
 					"cost" : {
-						"gold" : 5000,
-						"wood" : 5,
-						"ore" : 5
+						"gold" : 5000
 					}
 				}
 			}
 		}
 	},
+
 	"core:necropolis" : {
 		"town" : {
 			"buildings" : {
@@ -55,7 +49,7 @@
 						"gold" : 1500
 					}
 				},
-				"special3" : { // skelleton transformer
+				"special3" : { // Skeleton Transformer
 					"description" : "The Skeleton Transformer allows you to convert any creature into a skeleton, with the exceptions of living Dragons, Hydras and Sea Serpents/Haspids, which it transforms into Bone Dragons",
 					"cost" : {
 						"gold" : 1500
@@ -64,27 +58,26 @@
 			}
 		}
 	},
+
 	"core:tower" : {
 		"town" : {
 			"buildings" : {
-				"dwellingLvl4": {
+				"dwellingLvl4" : {
 					"cost" : {
-						"gold" : 2000,
-						"wood" : 5,
-						"ore" : 5,
 						"mercury" : 1,
-						"gems" : 1,
+						"sulfur" : 1,
 						"crystal" : 1,
-						"sulfur" : 1
+						"gems" : 1
 					}
 				}
 			}
 		}
 	},
+
 	"core:dungeon" : {
 		"town" : {
 			"buildings" : {
-				"special2" : { // Mana vortex
+				"special2" : { // Mana Vortex
 					"cost" : {
 						"gold" : 2500
 					}
@@ -98,26 +91,16 @@
 				},
 				"dwellingLvl6" : {
 					"cost" : {
-						"gold" : 4000,
-						"wood" : 5,
-						"ore" : 5,
-						"mercury" : 5
+						"gold" : 4000
 					}
 				},
 				"dwellingLvl7" : {
-					"requires#override" : [
-						"allOf",
-						[
-							"anyOf",
-							[ "dwellingLvl5" ],
-							[ "dwellingLvl5B" ]
-						],
-						[ "dwellingLvl6" ]
-					]
+					"requires" : [ "allOf", [ "anyOf", [ "dwellingLvl5" ], [ "dwellingLvl5B" ] ], [ "dwellingLvl6" ] ]
 				}
 			}
 		}
 	},
+
 	"core:stronghold" : {
 		"town" : {
 			"buildings" : {
@@ -134,40 +117,29 @@
 			}
 		}
 	},
+
 	"core:fortress" : {
 		"town" : {
 			"buildings" : {
 				"dwellingUpLvl5" : {
 					"cost" : {
-						"gold" : 3000,
-						"wood" : 5,
-						"ore" : 5
+						"gold" : 3000
 					},
-					"requires#override" : [
-						"allOf",
-						[ "marketplace" ],
-						[ "dwellingLvl4" ]
-					],
-					"upgrades" : "dwellingLvl5"
+					"requires" : [ "allOf", [ "marketplace" ], [ "dwellingLvl4" ] ]
 				}
 			}
 		}
 	},
+
 	"core:conflux" : {
 		"town" : {
 			"buildings" : {
-				"dwellingUpLvl1" :
-				{
-					"requires#override" : [
-						"allOf",
-						[ "horde1" ]
-					]
+				"dwellingUpLvl1" : {
+					"requires" : [ "horde1" ]
 				},
 				"dwellingLvl7" : {
 					"cost" : {
 						"gold" : 10000,
-						"wood" : 10,
-						"ore" : 10,
 						"mercury" : 10
 					}
 				}

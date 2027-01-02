@@ -1,21 +1,19 @@
 {
 	"name" : "Cursed Lamp",
-	"description" : "New object: Cursed Lamp. Hero has one time chance of purchasing 1-3 efreet with their normal cost. Appears on lava and sand", 
+	"description" : "New object: Cursed Lamp. Hero has one time chance of purchasing 1-3 efreet with their normal cost. Appears on lava and sand",
 	"modType" : "Objects",
-	"author" : "Krs based on original ideea from Hourglass on http://heroescommunity.com/. Object based on Ancient Lamp made by HotA Crew. ",
-	"contact" : "",
+	"author" : "Krs based on original idea from Hourglass on http://heroescommunity.com/. Object based on Ancient Lamp made by HotA Crew.",
 	"licenseName" : "Creative Commons Attribution-ShareAlike",
 	"licenseURL" : "http://creativecommons.org/licenses/by-sa/4.0/deed",
 	"version" : "0.0.1",
 	"downloadSize" : 0.04,
-	"compatibility" :
-	{
-		"min" : "1.5.5"
+	"compatibility" : {
+		"min" : "1.8.0"
 	},
-	"depends" : [ "hota.mapobjects" ],
-	"objects" :
-	[
-		"config/cursedLamp"
+	"depends" : [
+		"hota.mapobjects"
+	],
+	"objects" : [
+		"config/cursedLamp.json"
 	]
 }
-

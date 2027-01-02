@@ -1,8 +1,7 @@
 {
 	// Same change as in Andruids Plague Tent: allows the poison ability to be cast on a selected creature.
 	// A separate spell can not be used, the engine increases the health penalty every round only for core:poison
-	"core:poison" :
-	{
+	"core:poison" : {
 		"targetType" : "CREATURE"
 	}
 }

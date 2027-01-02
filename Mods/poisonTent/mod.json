@@ -3,39 +3,31 @@
 	"description" : "A new War Machine for Fortress Faction and a hero, Verdish, who starts and specialises with it. The Poison Tent poisons living enemy creatures, lowering their maximum health more every round",
 	"modType" : "Creatures",
 	"author" : "Krs based on Plague Tent and its graphics from Andruids, Trith",
-	"contact" : "",
 	"licenseName" : "Creative Commons Attribution-ShareAlike",
 	"licenseURL" : "http://creativecommons.org/licenses/by-sa/4.0/deed",
 	"version" : "0.1.0",
 	"downloadSize" : 0.2,
-	"compatibility" :
-	{
+	"compatibility" : {
 		"min" : "1.8.0"
 	},
-	"softDepends" :
-	[
+	"softDepends" : [
 		"hota.gamebalance.heroes",
 		"hota.gamebalance.startingsarmies",
 		"h3evo.sodmodifications"
 	],
-	"factions" :
-	[
+	"factions" : [
 		"config/poisonTentFortress.json"
 	],
-	"creatures" :
-	[
-		"config/poisonTentCreature.json"
-	],
-	"artifacts" :
-	[
-		"config/poisonTentArtifact.json"
-	],
-	"heroes" :
-	[
+	"heroes" : [
 		"config/poisonTentHeroes.json"
 	],
-	"spells" :
-	[
+	"creatures" : [
+		"config/poisonTentCreature.json"
+	],
+	"artifacts" : [
+		"config/poisonTentArtifact.json"
+	],
+	"spells" : [
 		"config/poisonTentSpells.json"
 	]
 }

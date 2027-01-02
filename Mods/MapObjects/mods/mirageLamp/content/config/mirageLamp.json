@@ -3,8 +3,7 @@
 		"name" : "Mirage Lamp",
 		"handler" : "configurable",
 		"types" : {
-			"mirageLamp" :
-			{
+			"mirageLamp" : {
 				"name" : "Mirage Lamp",
 				"description" : "Ancient Lamp or Cursed Lamp? What could it be?",
 				"sounds" : {
@@ -14,15 +13,12 @@
 				"visitMode" : "unlimited",
 				"onEmptyMessage" : "{Mirage Lamp}\r\n\r\n",
 				"blockedVisitable" : true,
-				"rewards" :
-				[
+				"rewards" : [
 					{
-						"appearChance" :
-						{
+						"appearChance" : {
 							"max" : 15
 						},
-						"limiter" : //condition to get reward
-						{
+						"limiter" : { // condition to get reward
 							"resources" : {"gold" : 2400}
 						},
 						"creatures" : [ {"type" : "masterGenie", "amount" : 4} ],
@@ -31,13 +27,11 @@
 						"message" : "{Mirage Lamp}\r\n\r\n"
 					},
 					{
-						"appearChance" :
-						{
+						"appearChance" : {
 							"min" : 15,
 							"max" : 30
 						},
-						"limiter" : //condition to get reward
-						{
+						"limiter" : { // condition to get reward
 							"resources" : {"gold" : 3000}
 						},
 						"creatures" : [ {"type" : "masterGenie", "amount" : 5} ],
@@ -46,13 +40,11 @@
 						"message" : "{Mirage Lamp}\r\n\r\n"
 					},
 					{
-						"appearChance" :
-						{
+						"appearChance" : {
 							"min" : 30,
 							"max" : 45
 						},
-						"limiter" : //condition to get reward
-						{
+						"limiter" : { // condition to get reward
 							"resources" : {"gold" : 3600}
 						},
 						"creatures" : [ {"type" : "masterGenie", "amount" : 6} ],
@@ -61,13 +53,11 @@
 						"message" : "{Mirage Lamp}\r\n\r\n"
 					},
 					{
-						"appearChance" :
-						{
+						"appearChance" : {
 							"min" : 45,
 							"max" : 50
 						},
-						"limiter" : //condition to get reward
-						{
+						"limiter" : { // condition to get reward
 							"resources" : {"gold" : 4200}
 						},
 						"creatures" : [ {"type" : "masterGenie", "amount" : 7} ],
@@ -76,13 +66,11 @@
 						"message" : "{Mirage Lamp}\r\n\r\n"
 					},
 					{
-						"appearChance" :
-						{
+						"appearChance" : {
 							"min" : 50,
 							"max" : 67
 						},
-						"limiter" : //condition to get reward
-						{
+						"limiter" : { // condition to get reward
 							"resources" : {"gold" : 1100}
 						},
 						"creatures" : [ {"type" : "efreetSultan", "amount" : 1} ],
@@ -91,13 +79,11 @@
 						"message" : "{Mirage Lamp}\r\n\r\n"
 					},
 					{
-						"appearChance" :
-						{
+						"appearChance" : {
 							"min" : 67,
 							"max" : 83
 						},
-						"limiter" : //condition to get reward
-						{
+						"limiter" : { // condition to get reward
 							"resources" : {"gold" : 2200}
 						},
 						"creatures" : [ {"type" : "efreetSultan", "amount" : 2} ],
@@ -106,12 +92,10 @@
 						"message" : "{Mirage Lamp}\r\n\r\n"
 					},
 					{
-						"appearChance" :
-						{
-							"min" :  83
+						"appearChance" : {
+							"min" : 83
 						},
-						"limiter" : //condition to get reward
-						{
+						"limiter" : { // condition to get reward
 							"resources" : {"gold" : 3300}
 						},
 						"creatures" : [ {"type" : "efreetSultan", "amount" : 3} ],
@@ -125,10 +109,8 @@
 					"rarity" : 200,
 					"zoneLimit" : 1
 				},
-				"templates" :
-				{
-					"advMirageLamp" :
-					{
+				"templates" : {
+					"advMirageLamp" : {
 						"animation" : "hota/ancientLamp/avtglam",
 						"visitableFrom" : [ "+++", "+++", "+++" ],
 						"mask" : ["VAV"],
@@ -136,30 +118,28 @@
 					}
 				}
 			}
-		}	
+		}
 	},
-	"hota.mapobjects:ancientLamp" : { // override sand terrain for Ancient Lamp
+
+	// Sand is used by Mirage Lamp
+	"hota.mapobjects:ancientLamp" : {
 		"types" : {
 			"ancientLamp" : {
 				"templates" : {
 					"avtglam" : {
-						"animation" : "hota/ancientLamp/avtglam",
-						"visitableFrom" : [ "+++", "+++", "+++" ],
-						"mask" : ["VAV"],
 						"allowedTerrains" : [ "snow" ]
 					}
 				}
 			}
 		}
 	},
-	"h3evo.mapobjects.cursedlamp:cursedLamp" : { // override sand terrain for Cursed Lamp
+
+	// Sand is used by Mirage Lamp
+	"h3evo.mapobjects.cursedlamp:cursedLamp" : {
 		"types" : {
 			"cursedLamp" : {
 				"templates" : {
 					"advCursedLamp" : {
-						"animation" : "hota/ancientLamp/avtglam",
-						"visitableFrom" : [ "+++", "+++", "+++" ],
-						"mask" : ["VAV"],
 						"allowedTerrains" : [ "lava" ]
 					}
 				}

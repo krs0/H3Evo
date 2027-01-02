@@ -1,19 +1,16 @@
 {
-	"poisonTent" :
-	{
+	"poisonTent" : {
 		"class" : "SPECIAL",
 		"type" : [ "HERO" ],
 		"warMachine" : "poisonTent",
 		"slot" : "MACH3",
 		"value" : 1500,
-		"text" :
-		{
+		"text" : {
 			"name" : "Poison Tent",
 			"description" : "{Poison Tent}\n\nPoisons living enemy creatures for 3 rounds. Their maximum health drops by 10%, and by more every round, up to 30%.",
 			"event" : "The Poison Tent reeks of venom brewed in the swamps. Your foes will learn to fear its fumes."
 		},
-		"graphics" :
-		{
+		"graphics" : {
 			"image" : "poisonTentArtifact",
 			"map" : "poisonTentMap",
 			"scenarioBonus" : "poisonTentIconLarge"

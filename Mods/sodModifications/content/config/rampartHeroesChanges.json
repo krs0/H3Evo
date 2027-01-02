@@ -1,6 +1,5 @@
 {
-	"core:aeris" :
-	{
+	"core:aeris" : {
 		"army" : [
 			{
 				"creature" : "centaur",
@@ -20,8 +19,7 @@
 		]
 	},
 
-	"core:alagar" :
-	{
+	"core:alagar" : {
 		"army" : [
 			{
 				"creature" : "centaur",
@@ -41,8 +39,7 @@
 		]
 	},
 
-	"core:clancy" :
-	{
+	"core:clancy" : {
 		"army" : [
 			{
 				"creature" : "centaur",
@@ -62,8 +59,7 @@
 		]
 	},
 
-	"core:coronius" :
-	{
+	"core:coronius" : {
 		"army" : [
 			{
 				"creature" : "centaur",
@@ -83,8 +79,7 @@
 		]
 	},
 
-	"core:elleshar" :
-	{
+	"core:elleshar" : {
 		"army" : [
 			{
 				"creature" : "centaur",
@@ -104,8 +99,7 @@
 		]
 	},
 
-	"core:gem" :
-	{
+	"core:gem" : {
 		"army" : [
 			{
 				"creature" : "centaur",
@@ -125,8 +119,7 @@
 		]
 	},
 
-	"core:ivor" :
-	{
+	"core:ivor" : {
 		"army" : [
 			{
 				"creature" : "centaur",
@@ -146,8 +139,7 @@
 		]
 	},
 
-	"core:jenova" :
-	{
+	"core:jenova" : {
 		"army" : [
 			{
 				"creature" : "centaur",
@@ -167,8 +159,7 @@
 		]
 	},
 
-	"core:kyrre" :
-	{
+	"core:kyrre" : {
 		"army" : [
 			{
 				"creature" : "centaur",
@@ -188,8 +179,7 @@
 		]
 	},
 
-	"core:malcom" :
-	{
+	"core:malcom" : {
 		"army" : [
 			{
 				"creature" : "centaur",
@@ -209,8 +199,7 @@
 		]
 	},
 
-	"core:melodia" :
-	{
+	"core:melodia" : {
 		"army" : [
 			{
 				"creature" : "centaur",
@@ -230,8 +219,7 @@
 		]
 	},
 
-	"core:mephala" :
-	{
+	"core:mephala" : {
 		"army" : [
 			{
 				"creature" : "centaur",
@@ -251,8 +239,7 @@
 		]
 	},
 
-	"core:ryland" :
-	{
+	"core:ryland" : {
 		"army" : [
 			{
 				"creature" : "centaur",
@@ -272,29 +259,7 @@
 		]
 	},
 
-	"core:thorgrim" :
-	{
-		"army" : [
-			{
-				"creature" : "centaur",
-				"min" : 16,
-				"max" : 22
-			},
-			{
-				"creature" : "dwarf",
-				"min" : 4,
-				"max" : 6
-			},
-			{
-				"creature" : "woodElf",
-				"min" : 3,
-				"max" : 4
-			}
-		]
-	},
-	
-	"core:uland" :
-	{
+	"core:thorgrim" : {
 		"army" : [
 			{
 				"creature" : "centaur",
@@ -314,23 +279,22 @@
 		]
 	},
 
-	"core:ufretin" :
-	{
+	"core:uland" : {
 		"army" : [
 			{
-				"creature" : "dwarf",
-				"min" : 5,
-				"max" : 7
+				"creature" : "centaur",
+				"min" : 16,
+				"max" : 22
 			},
 			{
 				"creature" : "dwarf",
-				"min" : 5,
-				"max" : 7
+				"min" : 4,
+				"max" : 6
 			},
 			{
-				"creature" : "dwarf",
-				"min" : 5,
-				"max" : 7
+				"creature" : "woodElf",
+				"min" : 3,
+				"max" : 4
 			}
 		]
 	}
