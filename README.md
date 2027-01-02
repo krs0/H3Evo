@@ -29,6 +29,7 @@ VCMI 1.8 and these mods: Horn of the Abyss, Tides of War, Heavenly Forge 2000, W
   - Cannot be cast into the Fog of War
   - Shows when the target has the wrong terrain type (water or land). Trying it anyway costs no mana, movement or daily cast.
   - Landing next to a neutral creature starts a fight
+- **Fireball, Frost Ring and Inferno** deal 15 damage per spell power instead of 10. Fireball costs 9 mana with Basic Fire Magic or better (before: 12), and 12 without it (before: 15).
 - **Lava** slows heroes down: movement cost is 125% instead of 100%
 
 ## War machines
@@ -52,9 +53,9 @@ All heroes of a faction start with the same three stacks:
 | Faction | Now | Before |
 |---|---|---|
 | Castle | 14-20 Pikemen, 5-7 Archers, 4-5 Griffins | 10-20, 4-7, 4-5 |
-| Rampart | 16-22 Centaurs, 4-6 Dwarves, 3-4 Wood Elves | 12-24, 5-7, 2-4 |
+| Rampart | 16-22 Centaurs, 5-7 Dwarves, 3-4 Wood Elves | 12-24, 5-7, 2-4 |
 | Inferno | 20-30 Imps, 5-7 Gogs, 4-5 Hell Hounds | same as HotA |
-| Stronghold | 20-26 Goblins, 5-7 Wolf Riders, 4-6 Orcs | 20-30, 5-7, 5-6 |
+| Stronghold | 20-30 Goblins, 5-7 Wolf Riders, 5-6 Orcs | same as HotA |
 | Fortress | 18-24 Gnolls, 5-7 Lizardmen, 4-5 Serpent Flies | 15-25, 4-7, 3-4 |
 | Heavenly Forge | 16-22 Grunts, 4-6 Cyber Dead, 2-3 Pyros | 15, 7, 4 |
 
@@ -64,20 +65,18 @@ Exceptions:
 - Piquedram: three stacks of 7-9 Stone Gargoyles (before: 5-7)
 - Straker: three stacks of 6-8 Walking Dead (same as HotA)
 - A second stack of their creature instead of the middle stack: Edric (Griffins), Ivor (Wood Elves), Fiona and Xeron (Hell Hounds), Korbac (Serpent Flies)
-- Jabarkas: 20-26 Goblins and two stacks of 5-6 Orcs
+- Giselle: 4-6 Dwarves
+- Jabarkas: 20-30 Goblins and two stacks of 5-6 Orcs (same as HotA)
 - Bron: 3-4 Basilisks instead of Lizardmen (before: 4-7)
 - Rengust: 2 Stingers instead of Pyros
 - A war machine instead of the middle stack: Christian, Pyre, Gerwulf and Gurnisson (Ballista), Rion and Gem (First Aid Tent), Verdish (Poison Tent)
 - Bubonic: two stacks of 3-5 Zombies and a Plague Tent (before: 20-30 Skeletons, 4-6 Wights and a Plague Tent)
-- Conflux, only these four heroes:
-  - Fiur and Ignissa: 15-25 Pixies, 3-5 Air Elementals, 2-3 Fire Elementals
-  - Lacus and Kalt: 15-25 Pixies, 3-5 Water Elementals, 3-4 Water Elementals
+- Conflux, only Lacus and Kalt: 15-25 Pixies, 3-5 Water Elementals, 3-4 Water Elementals
 
 ### Skills and specialties
 | Hero | Now | Before |
 |---|---|---|
 | Verdish | Specialty Poison Tent (9 casts instead of 6), Basic Sorcery | Specialty First Aid, Basic First Aid |
-| Ash | Basic Fire Magic | Basic Eagle Eye |
 | Synca | Advanced Leadership | Basic Leadership, Basic Scholar |
 | Heretics (all) | Start with 2 Knowledge | 1 Knowledge |
 | Flamius | Basic Offense | Basic Estates |
@@ -85,7 +84,7 @@ Exceptions:
 | Agar | Advanced Wisdom | Basic Wisdom, Basic Earth Magic |
 | Everest | Starts with Shield and Bloodlust | Starts with Assume Control |
 | Deckard (Armorer), Charity (Sorcery) | Specialty gives 5% per level | 7% per level |
-| Sheikleen (Intelligence) | Specialty gives 5% per level | 10% per level |
+| Sheikleen (Intelligence), Everest (Mysticism) | Specialty gives 5% per level | 10% per level |
 
 Skills that are not listed stay as they were.
 
@@ -120,7 +119,8 @@ Only the changed parts of the price are listed. The rest of the price stays.
 | Castle | Upg. Cathedral (Paladins) | 10000 gold, 10 gems | 5000 gold, 5 gems |
 | Rampart | Enchanted Spring | 5 crystal | 10 crystal |
 | Rampart | Unicorn Glade | 5 gems | 10 gems |
-| Rampart | Dragon Cliffs | Needs only Unicorn Glade | Needs Dendroid Arches and Mage Guild level 2 |
+| Rampart | Mystic Pond | 1500 gold | 2000 gold |
+| Rampart | Treasury | 2000 gold | 5000 gold |
 | Tower | Mage Tower | 1 each of mercury, sulfur, crystal and gems | 5 each |
 | Tower | Dragon Factory (Drake Golems) | Also needs Mage Tower | |
 | Inferno | Castle Gate | 5000 gold | 10000 gold |
@@ -130,7 +130,6 @@ Only the changed parts of the price are listed. The rest of the price stays.
 | Dungeon | Labyrinth | 3000 gold, 5 ore, 5 gems | 4000 gold, 10 ore, 10 gems |
 | Dungeon | Primeval Maw (Illithids) | 3000 gold | 1000 gold |
 | Dungeon | Manticore Lair | 4000 gold | 5000 gold |
-| Dungeon | Dragon Cave | Needs Manticore Lair and either Labyrinth or Primeval Maw. No Mage Guild needed. | Needs Mage Guild level 2 and Chapel of Stilled Voices |
 | Stronghold | Ogre Fort | 10 wood | 20 wood |
 | Stronghold | Cyclops Cave | 10 ore | 20 ore |
 | Fortress | Upg. Gorgon Lair | 3000 gold. Needs Marketplace and Basilisk Pit. | 2000 gold. Needs Resource Silo. |
@@ -144,7 +143,8 @@ Only the changed parts of the price are listed. The rest of the price stays.
 | Creature | | Now | Before |
 |---|---|---|---|
 | Hell Hound | Weekly growth | 6 | 5 |
-| Sharpshooter | Group size on the map | 15-25 | 10-16 |
+| Orc Chieftain | Damage | 3-6 | 2-5 |
+| Zealot | Advanced Bless | 1 cast on a chosen ally, for 3 rounds | none |
 
 ### Tides of War
 Only creatures are used. Every original faction has one alternative creature with its upgrade:
@@ -169,8 +169,8 @@ Pictures are in the wiki: [alternative creatures](https://github.com/krs0/H3Evo/
 | Dragon Golem | Price | 5000 gold | 4000 gold |
 | Dragon Golem | Speed | 12 | 15 |
 | Dragon Golem | Magic | Spell damage reduced by 50% | 40% magic resistance |
-| Illithid | Hypnotize | 1 cast, spell power 25 | 3 casts, spell power 80 |
-| Alhoon | Hypnotize | 2 casts, spell power 50 | 5 casts, spell power 160 |
+| Illithid | Hypnotize | Advanced, 1 cast, spell power 100 | Basic, 3 casts, spell power 80 |
+| Alhoon | Hypnotize | Advanced, 2 casts, spell power 100 | Basic, 5 casts, spell power 160 |
 | Quetzalcouatl | Speed | 12 | 14 |
 | Triton | Price | 250 gold | 230 gold |
 | Triton | Damage | 3-6 | 2-5 |
@@ -260,6 +260,7 @@ These combined artifacts take up only one slot. They cannot be taken apart anymo
 | 30% | 20 Pit Lords, 30 Horned Demons, 20 Cerberi | 8 Efreeti |
 | 10% | 28 Pit Lords, 40 Horned Demons, 28 Cerberi | 10 Efreeti |
 
+- **Creature banks** are bigger on average. Chances from the smallest to the biggest size are 15/35/35/15% instead of 30/30/30/10%. This applies to Cyclops Stockpile, Dwarven Treasury, Griffin Conservatory, Imp Cache, Medusa Stores, Naga Bank, Dragon Fly Hive, Shipwreck, Derelict Ship, Crypt, Dragon Utopia, and from HotA to Experimental Shop, Red Tower and Wolf Raider Picket.
 - **Experimental Shop** (HotA): rewards 1 to 4 Drake Golems instead of Giants
 - **Warehouses** (HotA) give a random amount every week:
   - Wood and Ore: 7-14 instead of 10
@@ -274,7 +275,7 @@ These combined artifacts take up only one slot. They cannot be taken apart anymo
 | [Map Objects](Mods/MapObjects/README.md) | Cursed Lamp, Mirage Lamp, Demon Domain |
 | [Fused Artifacts](Mods/FusedArtifacts/README.md) | One-slot combined artifacts |
 | [Modifications to SoD](Mods/sodModifications/README.md) | Original heroes, towns, creatures and artifacts |
-| [Modifications to HotA](Mods/hotaModifications/README.md) | Warehouses, Experimental Shop |
+| [Modifications to HotA](Mods/hotaModifications/README.md) | Warehouses, Experimental Shop, HotA creature banks |
 | [Modifications to ToW](Mods/ToWModifications/README.md) | Tides of War creatures |
 | [Modifications to Forge2K](Mods/Forge2KModifications/README.md) | Heavenly Forge |
 | [Modifications to Initiative](Mods/initiativeModifications/README.md) | Initiative of HotA, Heavenly Forge, Tides of War and Wake of Gods creatures |

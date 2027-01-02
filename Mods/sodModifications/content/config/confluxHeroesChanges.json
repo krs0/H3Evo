@@ -1,44 +1,4 @@
 {
-	"core:fiur" : {
-		"army" : [
-			{
-				"creature" : "pixie",
-				"min" : 15,
-				"max" : 25
-			},
-			{
-				"creature" : "airElemental",
-				"min" : 3,
-				"max" : 5
-			},
-			{
-				"creature" : "fireElemental",
-				"min" : 2,
-				"max" : 3
-			}
-		]
-	},
-
-	"core:ignissa" : {
-		"army" : [
-			{
-				"creature" : "pixie",
-				"min" : 15,
-				"max" : 25
-			},
-			{
-				"creature" : "airElemental",
-				"min" : 3,
-				"max" : 5
-			},
-			{
-				"creature" : "fireElemental",
-				"min" : 2,
-				"max" : 3
-			}
-		]
-	},
-
 	"core:lacus" : {
 		"army" : [
 			{

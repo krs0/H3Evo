@@ -9,7 +9,8 @@
 		"min" : "1.8.0"
 	},
 	"depends" : [
-		"forge2k"
+		"forge2k",
+		"forge2k.hotagamebalance"
 	],
 	"factions" : [
 		"config/factionsChanges.json"

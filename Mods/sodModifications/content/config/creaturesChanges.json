@@ -3,14 +3,28 @@
 		"growth" : 6
 	},
 
-	"core:ghostDragon" : {
-		"fightValue" : 3228
+	"core:orcChieftain" : {
+		"damage" : {
+			"min" : 3,
+			"max" : 6
+		}
 	},
 
-	"core:sharpshooter" : {
-		"advMapAmount" : {
-			"min" : 15,
-			"max" : 25
+	"core:zealot" : {
+		"abilities" : {
+			"castsBless" : {
+				"type" : "SPELLCASTER",
+				"subtype" : "spell.bless",
+				"val" : 2 // Advanced
+			},
+			"casts" : {
+				"type" : "CASTS",
+				"val" : 1
+			},
+			"castLength" : {
+				"type" : "CREATURE_ENCHANT_POWER",
+				"val" : 3
+			}
 		}
 	}
 }

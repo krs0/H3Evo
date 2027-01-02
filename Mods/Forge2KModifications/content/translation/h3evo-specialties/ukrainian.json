@@ -1,5 +1,7 @@
 {
 	"hero.forge2k.cyb_deckard2k.specialty.description" : "Навичка \"Захист\" покращується на 5% за кожен рівень.",
 	"hero.forge2k.tp_charity2k.specialty.description" : "Навичка \"Чародійство\" покращується на 5% за кожен рівень.",
-	"hero.forge2k.tp_sheikleen2k.specialty.description" : "Навичка \"Інтелект\" покращується на 5% за кожен рівень."
+	"hero.forge2k.tp_sheikleen2k.specialty.description" : "Навичка \"Інтелект\" покращується на 5% за кожен рівень.",
+	"hero.forge2k.tp_everest2k.specialty.description" : "Навичка \"Містицизм\" покращується на 5% за кожен рівень.",
+	"building.forge2k.forge2k.special2.description" : "Наномедик дає можливість регенерувати частину здоров'я ваших бійців\r\n(3 x рівень) для будь-якої істоти в армії героя до кінця тижня."
 }

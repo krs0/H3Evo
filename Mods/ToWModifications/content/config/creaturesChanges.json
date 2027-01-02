@@ -79,22 +79,28 @@
 
 	"tides-of-war.alternative-creatures:mdtAlhoon" : {
 		"abilities" : {
+			"castsHypnotize" : {
+				"val" : 2 // Advanced
+			},
 			"castsCount" : {
 				"val" : 2
 			},
 			"spellpower" : {
-				"val" : 50
+				"val" : 100
 			}
 		}
 	},
 
 	"tides-of-war.alternative-creatures:mdtIllithid" : {
 		"abilities" : {
+			"castsHypnotize" : {
+				"val" : 2 // Advanced
+			},
 			"castsCount" : {
 				"val" : 1
 			},
 			"spellpower" : {
-				"val" : 25
+				"val" : 100
 			}
 		}
 	},

@@ -300,6 +300,11 @@
 	},
 
 	"forge2k:tp_everest2k" : {
+		"texts" : {
+			"specialty" : {
+				"description" : "Increases the effect of Mysticism by 5% per hero level."
+			}
+		},
 		"army" : [
 			{
 				"creature" : "gruntSoldier2k",
@@ -317,6 +322,9 @@
 				"max" : 3
 			}
 		],
+		"specialty" : {
+			"stepSize" : 5
+		},
 		"spellbook" : [ "shield", "bloodlust" ]
 	},
 

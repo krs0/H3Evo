@@ -22,8 +22,15 @@
 						"gems" : 5
 					}
 				},
-				"dwellingLvl7" : {
-					"requires" : [ "dwellingLvl6" ]
+				"special1" : { // Mystic Pond
+					"cost" : {
+						"gold" : 1500
+					}
+				},
+				"special3" : { // Treasury
+					"cost" : {
+						"gold" : 2000
+					}
 				}
 			}
 		}
@@ -93,9 +100,6 @@
 					"cost" : {
 						"gold" : 4000
 					}
-				},
-				"dwellingLvl7" : {
-					"requires" : [ "allOf", [ "anyOf", [ "dwellingLvl5" ], [ "dwellingLvl5B" ] ], [ "dwellingLvl6" ] ]
 				}
 			}
 		}

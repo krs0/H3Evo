@@ -5,7 +5,7 @@ Part of [H3Evo](../../README.md). The main README describes the same changes for
 Balance changes to the Heavenly Forge faction.
 
 - Mod id: `h3evo.forge2kmodifications`
-- Depends on: `forge2k`
+- Depends on: `forge2k`, `forge2k.hotagamebalance` (HotA hero specialties), so these changes load on top of both
 
 *Before* is the last value set by the game or by a mod that loads earlier.
 
@@ -60,6 +60,7 @@ File: `content/config/heroesChanges.json`
 | `forge2k:cyb_deckard2k` | `specialty` | Armorer, 5% per level | 7% |
 | `forge2k:tp_charity2k` | `specialty` | Sorcery, 5% per level | 7% |
 | `forge2k:tp_sheikleen2k` | `specialty` | Intelligence, 5% per level | 10% |
+| `forge2k:tp_everest2k` | `specialty` | Mysticism, 5% per level | 10% |
 | `forge2k:tp_everest2k` | `spellbook` | `shield`, `bloodlust` | `assumeControl2k` |
 | `forge2k:cyb_flamius2k` | `skills` | Basic `logistics`, Basic `offence` | Basic `logistics`, Basic `estates` |
 | `forge2k:cyb_singhell2k` | `skills` | Advanced `tactics` | Basic `tactics`, Basic `intelligence` |
@@ -73,7 +74,7 @@ Starting armies:
 | 16-22 `gruntSoldier2k` + 4-6 `cyberDead2k` + 2 `stringer2k` | `forge2k:cyb_rengust2k` |
 | 4-6 `cyberDead2k` + 4-6 `cyberDead2k` + 4-6 `cyberDead2k` | `forge2k:cyb_singhell2k` |
 
-The specialty texts are translated in `content/translation/h3evo-specialties`.
+The specialty texts and the Nanomedic description are translated in `content/translation/h3evo-specialties`.
 
 ## Nanomedic
 File: `content/config/factionsChanges.json`. The building `special2` gives `HP_REGENERATION` 3 per creature level until the end of the week. Before, it was 7.

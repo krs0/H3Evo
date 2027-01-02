@@ -1,18 +1,4 @@
 {
-	// Had Basic Wisdom and Basic Eagle Eye
-	"core:ash" : {
-		"skills" : [
-			{
-				"skill" : "wisdom",
-				"level" : "basic"
-			},
-			{
-				"skill" : "fireMagic",
-				"level" : "basic"
-			}
-		]
-	},
-
 	// Had Scholar as Secondary skill, bad for a Manticore Specialist
 	"core:synca" : {
 		"skills" : [

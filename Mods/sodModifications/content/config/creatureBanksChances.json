@@ -1,0 +1,331 @@
+{
+	// Chance of each size, from small to big: 15/35/35/15% instead of 30/30/30/10%
+	"core:creatureBank" : {
+		"types" : {
+			"cyclopsStockpile" : {
+				"rewards" : {
+					"modify@1" : {
+						"appearChance" : {
+							"min" : 0,
+							"max" : 15
+						}
+					},
+					"modify@2" : {
+						"appearChance" : {
+							"min" : 15,
+							"max" : 50
+						}
+					},
+					"modify@3" : {
+						"appearChance" : {
+							"min" : 50,
+							"max" : 85
+						}
+					},
+					"modify@4" : {
+						"appearChance" : {
+							"min" : 85,
+							"max" : 100
+						}
+					}
+				}
+			},
+			"dwarvenTreasury" : {
+				"rewards" : {
+					"modify@1" : {
+						"appearChance" : {
+							"min" : 0,
+							"max" : 15
+						}
+					},
+					"modify@2" : {
+						"appearChance" : {
+							"min" : 15,
+							"max" : 50
+						}
+					},
+					"modify@3" : {
+						"appearChance" : {
+							"min" : 50,
+							"max" : 85
+						}
+					},
+					"modify@4" : {
+						"appearChance" : {
+							"min" : 85,
+							"max" : 100
+						}
+					}
+				}
+			},
+			"griffinConservatory" : {
+				"rewards" : {
+					"modify@1" : {
+						"appearChance" : {
+							"min" : 0,
+							"max" : 15
+						}
+					},
+					"modify@2" : {
+						"appearChance" : {
+							"min" : 15,
+							"max" : 50
+						}
+					},
+					"modify@3" : {
+						"appearChance" : {
+							"min" : 50,
+							"max" : 85
+						}
+					},
+					"modify@4" : {
+						"appearChance" : {
+							"min" : 85,
+							"max" : 100
+						}
+					}
+				}
+			},
+			"impCache" : {
+				"rewards" : {
+					"modify@1" : {
+						"appearChance" : {
+							"min" : 0,
+							"max" : 15
+						}
+					},
+					"modify@2" : {
+						"appearChance" : {
+							"min" : 15,
+							"max" : 50
+						}
+					},
+					"modify@3" : {
+						"appearChance" : {
+							"min" : 50,
+							"max" : 85
+						}
+					},
+					"modify@4" : {
+						"appearChance" : {
+							"min" : 85,
+							"max" : 100
+						}
+					}
+				}
+			},
+			"medusaStore" : {
+				"rewards" : {
+					"modify@1" : {
+						"appearChance" : {
+							"min" : 0,
+							"max" : 15
+						}
+					},
+					"modify@2" : {
+						"appearChance" : {
+							"min" : 15,
+							"max" : 50
+						}
+					},
+					"modify@3" : {
+						"appearChance" : {
+							"min" : 50,
+							"max" : 85
+						}
+					},
+					"modify@4" : {
+						"appearChance" : {
+							"min" : 85,
+							"max" : 100
+						}
+					}
+				}
+			},
+			"nagaBank" : {
+				"rewards" : {
+					"modify@1" : {
+						"appearChance" : {
+							"min" : 0,
+							"max" : 15
+						}
+					},
+					"modify@2" : {
+						"appearChance" : {
+							"min" : 15,
+							"max" : 50
+						}
+					},
+					"modify@3" : {
+						"appearChance" : {
+							"min" : 50,
+							"max" : 85
+						}
+					},
+					"modify@4" : {
+						"appearChance" : {
+							"min" : 85,
+							"max" : 100
+						}
+					}
+				}
+			},
+			"dragonFlyHive" : {
+				"rewards" : {
+					"modify@1" : {
+						"appearChance" : {
+							"min" : 0,
+							"max" : 15
+						}
+					},
+					"modify@2" : {
+						"appearChance" : {
+							"min" : 15,
+							"max" : 50
+						}
+					},
+					"modify@3" : {
+						"appearChance" : {
+							"min" : 50,
+							"max" : 85
+						}
+					},
+					"modify@4" : {
+						"appearChance" : {
+							"min" : 85,
+							"max" : 100
+						}
+					}
+				}
+			}
+		}
+	},
+	"core:shipwreck" : {
+		"types" : {
+			"shipwreck" : {
+				"rewards" : {
+					"modify@1" : {
+						"appearChance" : {
+							"min" : 0,
+							"max" : 15
+						}
+					},
+					"modify@2" : {
+						"appearChance" : {
+							"min" : 15,
+							"max" : 50
+						}
+					},
+					"modify@3" : {
+						"appearChance" : {
+							"min" : 50,
+							"max" : 85
+						}
+					},
+					"modify@4" : {
+						"appearChance" : {
+							"min" : 85,
+							"max" : 100
+						}
+					}
+				}
+			}
+		}
+	},
+	"core:derelictShip" : {
+		"types" : {
+			"derelictShip" : {
+				"rewards" : {
+					"modify@1" : {
+						"appearChance" : {
+							"min" : 0,
+							"max" : 15
+						}
+					},
+					"modify@2" : {
+						"appearChance" : {
+							"min" : 15,
+							"max" : 50
+						}
+					},
+					"modify@3" : {
+						"appearChance" : {
+							"min" : 50,
+							"max" : 85
+						}
+					},
+					"modify@4" : {
+						"appearChance" : {
+							"min" : 85,
+							"max" : 100
+						}
+					}
+				}
+			}
+		}
+	},
+	"core:crypt" : {
+		"types" : {
+			"crypt" : {
+				"rewards" : {
+					"modify@1" : {
+						"appearChance" : {
+							"min" : 0,
+							"max" : 15
+						}
+					},
+					"modify@2" : {
+						"appearChance" : {
+							"min" : 15,
+							"max" : 50
+						}
+					},
+					"modify@3" : {
+						"appearChance" : {
+							"min" : 50,
+							"max" : 85
+						}
+					},
+					"modify@4" : {
+						"appearChance" : {
+							"min" : 85,
+							"max" : 100
+						}
+					}
+				}
+			}
+		}
+	},
+	"core:dragonUtopia" : {
+		"types" : {
+			"dragonUtopia" : {
+				"rewards" : {
+					"modify@1" : {
+						"appearChance" : {
+							"min" : 0,
+							"max" : 15
+						}
+					},
+					"modify@2" : {
+						"appearChance" : {
+							"min" : 15,
+							"max" : 50
+						}
+					},
+					"modify@3" : {
+						"appearChance" : {
+							"min" : 50,
+							"max" : 85
+						}
+					},
+					"modify@4" : {
+						"appearChance" : {
+							"min" : 85,
+							"max" : 100
+						}
+					}
+				}
+			}
+		}
+	}
+}

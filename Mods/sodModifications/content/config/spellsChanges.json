@@ -1,0 +1,59 @@
+{
+	"core:fireball" : {
+		"power" : 15,
+		"levels" : {
+			"none" : {
+				"cost" : 12,
+				"description" : "{Fireball}\n\nTroops within target hex and adjacent hexes take (15 + (power x 15)) damage.\n"
+			},
+			"basic" : {
+				"cost" : 9,
+				"description" : "{Basic Fireball}\n\nTroops within target hex and adjacent hexes take (15 + (power x 15)) damage.\n"
+			},
+			"advanced" : {
+				"cost" : 9,
+				"description" : "{Advanced Fireball}\n\nTroops within target hex and adjacent hexes take (30 + (power x 15)) damage.\n"
+			},
+			"expert" : {
+				"cost" : 9,
+				"description" : "{Expert Fireball}\n\nTroops within target hex and adjacent hexes take (60 + (power x 15)) damage.\n"
+			}
+		}
+	},
+
+	"core:frostRing" : {
+		"power" : 15,
+		"levels" : {
+			"none" : {
+				"description" : "{Frost Ring}\n\nTroops in hexes surrounding target hex receive (15 + (power x 15)) damage. Target hex is unaffected.\n"
+			},
+			"basic" : {
+				"description" : "{Basic Frost Ring}\n\nTroops in hexes surrounding target hex receive (15 + (power x 15)) damage. Target hex is unaffected.\n"
+			},
+			"advanced" : {
+				"description" : "{Advanced Frost Ring}\n\nTroops in hexes surrounding target hex receive (30 + (power x 15)) damage. Target hex is unaffected.\n"
+			},
+			"expert" : {
+				"description" : "{Expert Frost Ring}\n\nTroops in hexes surrounding target hex receive (60 + (power x 15)) damage. Target hex is unaffected.\n"
+			}
+		}
+	},
+
+	"core:inferno" : {
+		"power" : 15,
+		"levels" : {
+			"none" : {
+				"description" : "{Inferno}\n\nStrikes target hex and all hexes within two hexes for (20 + (power x 15)) damage.\n"
+			},
+			"basic" : {
+				"description" : "{Basic Inferno}\n\nStrikes target hex and all hexes within two hexes for (20 + (power x 15)) damage.\n"
+			},
+			"advanced" : {
+				"description" : "{Advanced Inferno}\n\nStrikes target hex and all hexes within two hexes for (40 + (power x 15)) damage.\n"
+			},
+			"expert" : {
+				"description" : "{Expert Inferno}\n\nStrikes target hex and all hexes within two hexes for (80 + (power x 15)) damage.\n"
+			}
+		}
+	}
+}

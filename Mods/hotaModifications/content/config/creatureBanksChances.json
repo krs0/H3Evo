@@ -1,0 +1,91 @@
+{
+	// Chance of each size, from small to big: 15/35/35/15% instead of 30/30/30/10%
+	"core:creatureBank" : {
+		"types" : {
+			"experimentalShop" : {
+				"rewards" : {
+					"modify@1" : {
+						"appearChance" : {
+							"min" : 0,
+							"max" : 15
+						}
+					},
+					"modify@2" : {
+						"appearChance" : {
+							"min" : 15,
+							"max" : 50
+						}
+					},
+					"modify@3" : {
+						"appearChance" : {
+							"min" : 50,
+							"max" : 85
+						}
+					},
+					"modify@4" : {
+						"appearChance" : {
+							"min" : 85,
+							"max" : 100
+						}
+					}
+				}
+			},
+			"redTower" : {
+				"rewards" : {
+					"modify@1" : {
+						"appearChance" : {
+							"min" : 0,
+							"max" : 15
+						}
+					},
+					"modify@2" : {
+						"appearChance" : {
+							"min" : 15,
+							"max" : 50
+						}
+					},
+					"modify@3" : {
+						"appearChance" : {
+							"min" : 50,
+							"max" : 85
+						}
+					},
+					"modify@4" : {
+						"appearChance" : {
+							"min" : 85,
+							"max" : 100
+						}
+					}
+				}
+			},
+			"wolfRaiderPicket" : {
+				"rewards" : {
+					"modify@1" : {
+						"appearChance" : {
+							"min" : 0,
+							"max" : 15
+						}
+					},
+					"modify@2" : {
+						"appearChance" : {
+							"min" : 15,
+							"max" : 50
+						}
+					},
+					"modify@3" : {
+						"appearChance" : {
+							"min" : 50,
+							"max" : 85
+						}
+					},
+					"modify@4" : {
+						"appearChance" : {
+							"min" : 85,
+							"max" : 100
+						}
+					}
+				}
+			}
+		}
+	}
+}

@@ -26,6 +26,7 @@
 	],
 	"objects" : [
 		"config/experimentalShop.json",
+		"config/creatureBanksChances.json",
 		"config/warehousesWithRandomQuantities.json"
 	]
 }

@@ -40,8 +40,8 @@ Abilities:
 | `mdtTemplar`, `mdtPaladin` | `raisesMorale` | `MORALE` +1 for the hero, stacking group `Angels` | not set |
 | `mdtDrakeGolem` | `magicResistance` | `SPELL_DAMAGE_REDUCTION` 25 | `MAGIC_RESISTANCE` 20 |
 | `mdtDragonGolem` | `magicResistance` | `SPELL_DAMAGE_REDUCTION` 50 | `MAGIC_RESISTANCE` 40 |
-| `mdtIllithid` | `castsCount`, `spellpower` | 1, 25 | 3, 80 |
-| `mdtAlhoon` | `castsCount`, `spellpower` | 2, 50 | 5, 160 |
+| `mdtIllithid` | `castsHypnotize`, `castsCount`, `spellpower` | 2 (Advanced), 1, 100 | 1 (Basic), 3, 80 |
+| `mdtAlhoon` | `castsHypnotize`, `castsCount`, `spellpower` | 2 (Advanced), 2, 100 | 1 (Basic), 5, 160 |
 
 `tides-of-war.neutral-creatures:mdtDemilich` is already disabled (`special`) in ToW.
 

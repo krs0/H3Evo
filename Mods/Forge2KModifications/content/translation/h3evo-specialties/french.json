@@ -1,5 +1,7 @@
 {
 	"hero.forge2k.cyb_deckard2k.specialty.description" : "Confère un bonus de 5 % par niveau au pourcentage de la compétence Défense.",
 	"hero.forge2k.tp_charity2k.specialty.description" : "Bénéficie d’un bonus de 5 % par niveau au pourcentage de la compétence Sorcellerie.",
-	"hero.forge2k.tp_sheikleen2k.specialty.description" : "Bénéficie d’un bonus de 5 % par niveau au pourcentage de la compétence Intelligence."
+	"hero.forge2k.tp_sheikleen2k.specialty.description" : "Bénéficie d’un bonus de 5 % par niveau au pourcentage de la compétence Intelligence.",
+	"hero.forge2k.tp_everest2k.specialty.description" : "Bénéficie d’un bonus de 5 % par niveau à la compétence Mysticisme.",
+	"building.forge2k.forge2k.special2.description" : "Le Nanomédical confère un bonus de régénération de Santé\n(3 x niveau de l'unité) à toute créature présente dans l'armée du héros en visite, jusqu'à la fin de la semaine en cours."
 }

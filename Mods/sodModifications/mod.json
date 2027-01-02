@@ -20,6 +20,8 @@
 		"hota.gamebalance.creatures",
 		"hota.gamebalance.factions",
 		"hota.gamebalance.artifacts",
+		"hota.gamebalance.spells",
+		"hota.gamebalance.objects",
 		"hota.lessrandomstart",
 		"tides-of-war.hota-building-patch"
 	],
@@ -34,7 +36,6 @@
 		"config/castleHeroesChanges.json",
 		"config/rampartHeroesChanges.json",
 		"config/fortressHeroesChanges.json",
-		"config/strongholdHeroesChanges.json",
 		"config/confluxHeroesChanges.json"
 	],
 	"creatures" : [
@@ -42,6 +43,12 @@
 	],
 	"artifacts" : [
 		"config/artifactsChanges.json"
+	],
+	"objects" : [
+		"config/creatureBanksChances.json"
+	],
+	"spells" : [
+		"config/spellsChanges.json"
 	],
 	"terrains" : [
 		"config/terrainsChanges.json"
