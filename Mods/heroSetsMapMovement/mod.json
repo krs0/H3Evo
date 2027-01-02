@@ -10,6 +10,9 @@
 	"compatibility" : {
 		"min" : "1.8.0"
 	},
+	"depends" : [
+		"forge2k"
+	],
 	"settings" : {
 		"heroes" : {
 			// Single value: same base movement for any creature speed.
@@ -69,6 +72,13 @@
 					"valueType" : "BASE_NUMBER",
 					"limiters" : [ { "type" : "FACTION_LIMITER", "faction" : "conflux" } ]
 				},
+				"forgeMovement" : {
+					"type" : "MOVEMENT",
+					"subtype" : "heroMovementLand",
+					"val" : 50,
+					"valueType" : "BASE_NUMBER",
+					"limiters" : [ { "type" : "FACTION_LIMITER", "faction" : "forge2k:forge2k" } ]
+				},
 
 				// Movement points at sea for each hero level
 				"levelMovementSea" : {
@@ -120,6 +130,13 @@
 					"val" : -100,
 					"valueType" : "BASE_NUMBER",
 					"limiters" : [ { "type" : "FACTION_LIMITER", "faction" : "inferno" } ]
+				},
+				"forgeMovementSea" : {
+					"type" : "MOVEMENT",
+					"subtype" : "heroMovementSea",
+					"val" : -100,
+					"valueType" : "BASE_NUMBER",
+					"limiters" : [ { "type" : "FACTION_LIMITER", "faction" : "forge2k:forge2k" } ]
 				}
 			}
 		}

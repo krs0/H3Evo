@@ -22,8 +22,6 @@ Each submod also has its own [detailed README](#submods-and-details) with ids an
 ### Requirements
 VCMI 1.8 and these mods: Horn of the Abyss, Tides of War, Heavenly Forge 2000, Wake of Gods (neutral creatures), Andruids' Expansion (Plague Tent) and Asphalt Terrain.
 
-The Initiative mod is optional.
-
 ## General rules
 - Neutral creatures never join for free. When they join for gold, only 50% of the stack joins.
 - **Dimension Door:**
@@ -99,11 +97,15 @@ Movement of a hero on the map depends on the faction and level of the hero inste
 | Stronghold | +100 | -100 |
 | Dungeon | +50 | -50 |
 | Conflux | +50 | +50 |
+| Factory | +50 | -50 |
+| Heavenly Forge | +50 | -100 |
 | Castle | 0 | +50 |
 | Rampart | 0 | 0 |
 | Inferno | 0 | -100 |
 | Tower | -50 | 0 |
 | Fortress | -50 | +100 |
+| Cove | -50 | +150 |
+| Bulwark | -50 | 0 |
 | Necropolis | -100 | 0 |
 | Other factions | 0 | 0 |
 
@@ -204,6 +206,20 @@ Only [neutral creatures](https://github.com/krs0/H3Evo/wiki/WoG-Neutral-Creature
 
 The Werewolf with its dwelling and the Ghost are disabled, because Tides of War has them too.
 
+### Initiative
+Units with higher initiative act first, and speed only decides how far they move. Original creatures have the initiative from the Initiative mod. H3Evo adds it for the others:
+
+| Faction | Initiative |
+|---|---|
+| Cove | Nymph 8, Oceanid 9, Crew Mate 6, Seaman 7, Pirate 7, Corsair 8, Sea Dog 9, Stormbird 9, Ayssid 10, Sea Witch 7, Sorceress 8, Nix 7, Nix Warrior 8, Sea Serpent 9, Haspid 11 |
+| Factory | Halfling Grenadier 8, Mechanic 6, Engineer 7, Armadillo 5, Bellwether Armadillo 6, Automaton 7, Sentinel Automaton 8, Sandworm 8, Olgoi-Khorkhoi 10, Gunslinger 9, Bounty Hunter 10, Couatl 11, Crimson Couatl 12, Dreadnought 6, Juggernaut 7, Sandworm Larva 12 |
+| Bulwark | Kobold 5, Kobold Foreman 6, Mountain Ram 8, Argali 9, Snow Elf 7, Steel Elf 8, Yeti 7, Yeti Runemaster 8, Shaman 6, Great Shaman 7, Mammoth 5, War Mammoth 6, Jotunn 8, Jotunn Warlord 10 |
+| Heavenly Forge | Grunt 6, Trooper 7, Cyber Dead 4, Cyber Zombie 5, Pyro 6, Pyromaniac 7, Stinger 5, Bruiser 6, Jump Cadet 9, Jump Soldier 10, Tank 6, Heavy Tank 7, Juggernaut 7, Dreadnought 9 |
+| Alternative upgrades | Templar 6, Paladin 8, Dryad 8, Oak Dryad 9, Drake Golem 8, Dragon Golem 10, Succubus 8, Lilim 10, Werewolf 7, Dire Werewolf 9, Illithid 7, Alhoon 8, Couatl 10, Quetzalcouatl 11, Troll Hag 6, Troll Witch 7, Triton 7, Abyssal Triton 8 |
+| Neutral | Satyr 8, Fangarm 6, Leprechaun 8, Steel Golem 7, Mermaid 7, Ghost 7, Dread Skipper 7, Santa Gremlin 6, Sylvan Centaur 9, Arctic Sharpshooter 10, Lava Sharpshooter 10, Hell Steed 9, Nightmare 10, Arcane Sorceress 9, War Zealot 8, Gorynych 8, Dracolich 12 |
+
+Speed of these creatures is not changed by this. It is listed next to the initiative in the [detailed README](Mods/initiativeModifications/README.md).
+
 ## Artifacts
 
 ### Fused artifacts
@@ -261,6 +277,7 @@ These combined artifacts take up only one slot. They cannot be taken apart anymo
 | [Modifications to HotA](Mods/hotaModifications/README.md) | Warehouses, Experimental Shop |
 | [Modifications to ToW](Mods/ToWModifications/README.md) | Tides of War creatures |
 | [Modifications to Forge2K](Mods/Forge2KModifications/README.md) | Heavenly Forge |
+| [Modifications to Initiative](Mods/initiativeModifications/README.md) | Initiative of HotA, Heavenly Forge, Tides of War and Wake of Gods creatures |
 | [Modifications to WoG](Mods/wogModifications/README.md) | Disabled Wake of Gods creatures |
 
 ## Plans

@@ -1,0 +1,29 @@
+{
+	"name" : "Modifications to Initiative",
+	"description" : "Initiative for creatures of HotA, Heavenly Forge, Tides of War and Wake of Gods. Needs the Initiative mod.",
+	"modType" : "Mechanics",
+	"author" : "krs",
+	"version" : "0.1",
+	"downloadSize" : 0.01,
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"depends" : [
+		"initiative",
+		"forge2k",
+		"tides-of-war.alternative-creatures",
+		"tides-of-war.neutral-creatures",
+		"wake-of-gods.creatures",
+		"andruids-expansion.plaguetent"
+	],
+	"softDepends" : [
+		"hota.cove",
+		"hota.factory",
+		"hota.bulwark",
+		"hota.neutralcreatures",
+		"hota.cannon"
+	],
+	"creatures" : [
+		"config/initiative.json"
+	]
+}

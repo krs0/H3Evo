@@ -1,0 +1,396 @@
+{
+	// Cove
+	"hota.cove:nymph" : {
+		"initiative" : 8
+	},
+
+	"hota.cove:oceanid" : {
+		"initiative" : 9
+	},
+
+	"hota.cove:crewmate" : {
+		"initiative" : 6
+	},
+
+	"hota.cove:seaman" : {
+		"initiative" : 7
+	},
+
+	"hota.cove:pirate" : {
+		"initiative" : 7
+	},
+
+	"hota.cove:corsair" : {
+		"initiative" : 8
+	},
+
+	"hota.cove:seadog" : {
+		"initiative" : 9
+	},
+
+	"hota.cove:stormbird" : {
+		"initiative" : 9
+	},
+
+	"hota.cove:ayssid" : {
+		"initiative" : 10
+	},
+
+	"hota.cove:seaWitch" : {
+		"initiative" : 7
+	},
+
+	"hota.cove:sorceress" : {
+		"initiative" : 8
+	},
+
+	"hota.cove:nix" : {
+		"initiative" : 7
+	},
+
+	"hota.cove:nixWarrior" : {
+		"initiative" : 8
+	},
+
+	"hota.cove:seaserpent" : {
+		"initiative" : 9
+	},
+
+	"hota.cove:haspid" : {
+		"initiative" : 11
+	},
+
+	// Factory
+	"hota.factory:halflingGrenadier" : {
+		"initiative" : 8
+	},
+
+	"hota.factory:hotaMechanic" : {
+		"initiative" : 6
+	},
+
+	"hota.factory:hotaEngineer" : {
+		"initiative" : 7
+	},
+
+	"hota.factory:armadillo" : {
+		"initiative" : 5
+	},
+
+	"hota.factory:bellwetherArmadillo" : {
+		"initiative" : 6
+	},
+
+	"hota.factory:automaton" : {
+		"initiative" : 7
+	},
+
+	"hota.factory:sentinelAutomaton" : {
+		"initiative" : 8
+	},
+
+	"hota.factory:sandworm" : {
+		"initiative" : 8
+	},
+
+	"hota.factory:olgoiKhorkhoi" : {
+		"initiative" : 10
+	},
+
+	"hota.factory:gunslinger" : {
+		"initiative" : 9
+	},
+
+	"hota.factory:bountyHunter" : {
+		"initiative" : 10
+	},
+
+	"hota.factory:hotaCouatl" : {
+		"initiative" : 11
+	},
+
+	"hota.factory:crimsonCouatl" : {
+		"initiative" : 12
+	},
+
+	"hota.factory:hotaDreadnought" : {
+		"initiative" : 6
+	},
+
+	"hota.factory:hotaJuggernaut" : {
+		"initiative" : 7
+	},
+
+	"hota.factory:sandwormLarva" : {
+		"initiative" : 12
+	},
+
+	// Bulwark
+	"hota.bulwark:kobold" : {
+		"initiative" : 5
+	},
+
+	"hota.bulwark:koboldForeman" : {
+		"initiative" : 6
+	},
+
+	"hota.bulwark:mountainRam" : {
+		"initiative" : 8
+	},
+
+	"hota.bulwark:argali" : {
+		"initiative" : 9
+	},
+
+	"hota.bulwark:snowElf" : {
+		"initiative" : 7
+	},
+
+	"hota.bulwark:steelElf" : {
+		"initiative" : 8
+	},
+
+	"hota.bulwark:yeti" : {
+		"initiative" : 7
+	},
+
+	"hota.bulwark:yetiRunemaster" : {
+		"initiative" : 8
+	},
+
+	"hota.bulwark:shaman" : {
+		"initiative" : 6
+	},
+
+	"hota.bulwark:greatShaman" : {
+		"initiative" : 7
+	},
+
+	"hota.bulwark:mammoth" : {
+		"initiative" : 5
+	},
+
+	"hota.bulwark:warMammoth" : {
+		"initiative" : 6
+	},
+
+	"hota.bulwark:jotunn" : {
+		"initiative" : 8
+	},
+
+	"hota.bulwark:jotunnWarlord" : {
+		"initiative" : 10
+	},
+
+	// Heavenly Forge
+	"forge2k:gruntSoldier2k" : {
+		"initiative" : 6
+	},
+
+	"forge2k:footSoldier2k" : {
+		"initiative" : 7
+	},
+
+	"forge2k:cyberDead2k" : {
+		"initiative" : 4
+	},
+
+	"forge2k:cyberZombie2k" : {
+		"initiative" : 5
+	},
+
+	"forge2k:pyro2k" : {
+		"initiative" : 6
+	},
+
+	"forge2k:pyromaniac2k" : {
+		"initiative" : 7
+	},
+
+	"forge2k:stringer2k" : {
+		"initiative" : 5
+	},
+
+	"forge2k:bruiser2k" : {
+		"initiative" : 6
+	},
+
+	"forge2k:jumpSoldier2k" : {
+		"initiative" : 9
+	},
+
+	"forge2k:jumpTrooper2k" : {
+		"initiative" : 10
+	},
+
+	"forge2k:nagaTank2k" : {
+		"initiative" : 6
+	},
+
+	"forge2k:nagaHeavy2k" : {
+		"initiative" : 7
+	},
+
+	"forge2k:juggernaut2k" : {
+		"initiative" : 7
+	},
+
+	"forge2k:dreadnought2k" : {
+		"initiative" : 9
+	},
+
+	// Alternative upgrades
+	"tides-of-war.alternative-creatures:mdtTemplar" : {
+		"initiative" : 6
+	},
+
+	"tides-of-war.alternative-creatures:mdtPaladin" : {
+		"initiative" : 8
+	},
+
+	"tides-of-war.alternative-creatures:mdtDryad" : {
+		"initiative" : 8
+	},
+
+	"tides-of-war.alternative-creatures:mdtOakDryad" : {
+		"initiative" : 9
+	},
+
+	"tides-of-war.alternative-creatures:mdtDrakeGolem" : {
+		"initiative" : 8
+	},
+
+	"tides-of-war.alternative-creatures:mdtDragonGolem" : {
+		"initiative" : 10
+	},
+
+	"tides-of-war.alternative-creatures:mdtSukkub" : {
+		"initiative" : 8
+	},
+
+	"tides-of-war.alternative-creatures:mdtLilim" : {
+		"initiative" : 10
+	},
+
+	"tides-of-war.alternative-creatures:mdtWerewolf" : {
+		"initiative" : 7
+	},
+
+	"tides-of-war.alternative-creatures:mdtDireWerewolf" : {
+		"initiative" : 9
+	},
+
+	"tides-of-war.alternative-creatures:mdtIllithid" : {
+		"initiative" : 7
+	},
+
+	"tides-of-war.alternative-creatures:mdtAlhoon" : {
+		"initiative" : 8
+	},
+
+	"tides-of-war.alternative-creatures:mdtCouatl" : {
+		"initiative" : 10
+	},
+
+	"tides-of-war.alternative-creatures:mdtQuetzalcouatl" : {
+		"initiative" : 11
+	},
+
+	"tides-of-war.alternative-creatures:mdtTrollHag" : {
+		"initiative" : 6
+	},
+
+	"tides-of-war.alternative-creatures:mdtTrollWitch" : {
+		"initiative" : 7
+	},
+
+	"tides-of-war.alternative-creatures:mdtTriton" : {
+		"initiative" : 7
+	},
+
+	"tides-of-war.alternative-creatures:mdtAbyssalTriton" : {
+		"initiative" : 8
+	},
+
+	// Neutral
+	"hota.neutralcreatures:satyr" : {
+		"initiative" : 8
+	},
+
+	"hota.neutralcreatures:fangarm" : {
+		"initiative" : 6
+	},
+
+	"hota.neutralcreatures:leprechaun" : {
+		"initiative" : 8
+	},
+
+	"hota.neutralcreatures:steelGolem" : {
+		"initiative" : 7
+	},
+
+	"tides-of-war.neutral-creatures:mdtMermaid" : {
+		"initiative" : 7
+	},
+
+	"tides-of-war.neutral-creatures:mdtGhost" : {
+		"initiative" : 7
+	},
+
+	"tides-of-war.neutral-creatures:mdtDreadSkipper" : {
+		"initiative" : 7
+	},
+
+	"wake-of-gods.creatures:santaGremlin" : {
+		"initiative" : 6
+	},
+
+	"wake-of-gods.creatures:sylvanCentaur" : {
+		"initiative" : 9
+	},
+
+	"wake-of-gods.creatures:arcticSharpshooter" : {
+		"initiative" : 10
+	},
+
+	"wake-of-gods.creatures:lavaSharpshooter" : {
+		"initiative" : 10
+	},
+
+	"wake-of-gods.creatures:hellSteed" : {
+		"initiative" : 9
+	},
+
+	"wake-of-gods.creatures:nightmare" : {
+		"initiative" : 10
+	},
+
+	"wake-of-gods.creatures:wogSorceress" : {
+		"initiative" : 9
+	},
+
+	"wake-of-gods.creatures:warZealot" : {
+		"initiative" : 8
+	},
+
+	"wake-of-gods.creatures:gorynych" : {
+		"initiative" : 8
+	},
+
+	"wake-of-gods.creatures:dracolich" : {
+		"initiative" : 12
+	},
+
+	// War machines
+	"hota.cannon:cannon" : {
+		"initiative" : 0
+	},
+
+	"forge2k:supplyCart2k" : {
+		"initiative" : 0
+	},
+
+	"andruids-expansion.plaguetent:plagueTent" : {
+		"initiative" : 0
+	}
+}

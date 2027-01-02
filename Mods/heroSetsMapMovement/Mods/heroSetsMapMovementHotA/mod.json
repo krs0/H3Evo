@@ -1,0 +1,62 @@
+{
+	"name" : "Hero Sets Map Movement HotA",
+	"description" : "Movement of heroes from Cove, Factory and Bulwark.",
+	"modType" : "Compatibility",
+	"author" : "krs",
+	"licenseName" : "GNU General Public License v3.0",
+	"licenseURL" : "https://www.gnu.org/licenses/gpl-3.0.html",
+	"version" : "1.0.0",
+	"downloadSize" : 0.01,
+	"compatibility" : {
+		"min" : "1.8.0"
+	},
+	"depends" : [
+		"hota.cove",
+		"hota.factory",
+		"hota.bulwark"
+	],
+	"settings" : {
+		"bonuses" : {
+			"perHero" : {
+				// Difference from the average on land for each faction
+				"factoryMovement" : {
+					"type" : "MOVEMENT",
+					"subtype" : "heroMovementLand",
+					"val" : 50,
+					"valueType" : "BASE_NUMBER",
+					"limiters" : [ { "type" : "FACTION_LIMITER", "faction" : "hota.factory:factory" } ]
+				},
+				"coveMovement" : {
+					"type" : "MOVEMENT",
+					"subtype" : "heroMovementLand",
+					"val" : -50,
+					"valueType" : "BASE_NUMBER",
+					"limiters" : [ { "type" : "FACTION_LIMITER", "faction" : "hota.cove:cove" } ]
+				},
+				"bulwarkMovement" : {
+					"type" : "MOVEMENT",
+					"subtype" : "heroMovementLand",
+					"val" : -50,
+					"valueType" : "BASE_NUMBER",
+					"limiters" : [ { "type" : "FACTION_LIMITER", "faction" : "hota.bulwark:bulwark" } ]
+				},
+
+				// Difference from the average at sea for each faction
+				"coveMovementSea" : {
+					"type" : "MOVEMENT",
+					"subtype" : "heroMovementSea",
+					"val" : 150,
+					"valueType" : "BASE_NUMBER",
+					"limiters" : [ { "type" : "FACTION_LIMITER", "faction" : "hota.cove:cove" } ]
+				},
+				"factoryMovementSea" : {
+					"type" : "MOVEMENT",
+					"subtype" : "heroMovementSea",
+					"val" : -50,
+					"valueType" : "BASE_NUMBER",
+					"limiters" : [ { "type" : "FACTION_LIMITER", "faction" : "hota.factory:factory" } ]
+				}
+			}
+		}
+	}
+}
